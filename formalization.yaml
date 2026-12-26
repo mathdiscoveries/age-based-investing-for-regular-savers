@@ -1,0 +1,273 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Exact classification of undominated age-based stock allocations for a regular saver"
+  description: "Unconditional Lean 4 proofs of 11 of 11 compared theorems (0 sorry in the proved library and solution, 0 native_decide). A saver makes n positive deposits and splits each balance between cash (gross return 1) and a stock with independent copies of a nonconstant return R > 0, 1 < E[R] < ∞, P(R < 1) > 0, without borrowing or short sales. An age-based rule fixes the stock share by date. For n ≥ 3 no feasible history-dependent policy is better for every risk-averse saver exactly when the rule is all cash, or all stock before the last date with last share ≥ b/(b + c_n), where b is the essential supremum of the second-to-last all-stock balance (cutoff 1 if b = ∞). Every other rule, including the linear glide path and every constant share in (0, 1), is dominated by an explicit policy shifting dollars between consecutive dates. Also proved: the case n = 2 and, for unit deposits and n ≥ 3, variance savings and exchangeable returns. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/age-based-investing-for-regular-savers"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["q-fin.PM", "math.PR", "q-fin.MF"]
+  msc2020: ["91G10", "60E15", "91B16"]
+
+sources:
+  - title: "Exact classification of undominated age-based stock allocations for a regular saver"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.25662751"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25662751"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The informal statement and proof, reproduced in sources/target.md and sources/proof.md. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/age-based-investing-for-regular-savers."
+  - title: "The cost of diversification over time, and a simple way to improve target-date funds"
+    authors:
+      - "Haim Levy"
+      - "Moshe Levy"
+    id: "https://doi.org/10.1016/j.jbankfin.2020.105995"
+    type: paper
+    location: "doi:10.1016/j.jbankfin.2020.105995"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Compares target-date funds with rules whose exposure, counted with human capital, is on average constant over time."
+  - title: "Exponential Glide Paths"
+    authors:
+      - "Moshe Levy"
+      - "Haim Levy"
+    id: "https://joim.com/article/exponential-glide-paths/"
+    type: paper
+    location: "Journal of Investment Management 20(1) (2022), 25–36"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Table 3 (p. 34) suggests capping the stock fraction of financial wealth at one. For two positive deposits the capped endpoints give the two branches of two_date_classification: z_2 (c_1 + c_2) = z_1 c_1, or z_1 = 1 and z_2 ≥ c_1/(c_1 + c_2). For admissible returns, two_date_classification proves that among age-based rules with shares in [0, 1], these pairs and only these pairs are undominated."
+  - title: "Does constant asset allocation dominate buy-and-hold?"
+    authors:
+      - "Moshe Levy"
+    id: "https://doi.org/10.1016/j.frl.2024.105207"
+    type: paper
+    location: "doi:10.1016/j.frl.2024.105207"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "For a single initial investment, neither a constant stock fraction nor a finite lottery over constant fractions dominates buy-and-hold in second order."
+  - title: "Target Date Funds, and How to Improve Them"
+    authors:
+      - "Moshe Levy"
+      - "Richard Roll"
+    id: "https://doi.org/10.1007/978-3-031-69758-6_6"
+    type: paper
+    location: "doi:10.1007/978-3-031-69758-6_6"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The abstract compares linear and exponential glide paths. The chapter was not read in full. No mathematical result here relies on it."
+  - title: "On the Inefficiency of Bang-Bang and Stop-Loss Portfolio Strategies"
+    authors:
+      - "Christian Gollier"
+    id: "https://doi.org/10.1023/A:1007725428360"
+    type: paper
+    location: "doi:10.1023/A:1007725428360"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The abstract reports a proof by second-order dominance that alternating between all stock and all cash is inefficient. The article was not read. No mathematical result here relies on it."
+  - title: "On Multiperiod Stochastic Dominance"
+    authors:
+      - "C. C. Huang"
+      - "I. Vertinsky"
+      - "W. T. Ziemba"
+    id: "https://doi.org/10.2307/2330516"
+    type: paper
+    location: "doi:10.2307/2330516"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Compares given return distributions period by period. The article was not read. Its theorems were read as restated in the staff paper of Jeffrey. No mathematical result here relies on it."
+  - title: "The Application of Stochastic Dominance Techniques to Multi-Period Problems: Issues and Implications"
+    authors:
+      - "Scott R. Jeffrey"
+    id: "https://doi.org/10.22004/ag.econ.13547"
+    type: paper
+    location: "doi:10.22004/ag.econ.13547"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theorems 2.1 and 3.1 restate the results of Huang, Vertinsky and Ziemba (1978). No mathematical result here relies on it."
+  - title: "Are target date funds dinosaurs? Failure to adapt can lead to extinction"
+    authors:
+      - "Peter A. Forsyth"
+      - "Yuying Li"
+      - "Kenneth R. Vetzal"
+    id: "https://arxiv.org/abs/1705.00543"
+    type: paper
+    location: "arXiv:1705.00543"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Compares deterministic glide paths with adaptive strategies numerically, for regular contributions among other cases."
+  - title: "Optimal Asset Allocation for Retirement Saving: Deterministic vs. Time Consistent Adaptive Strategies"
+    authors:
+      - "Peter A. Forsyth"
+      - "Kenneth R. Vetzal"
+    id: "https://doi.org/10.1080/1350486X.2019.1584534"
+    type: paper
+    location: "doi:10.1080/1350486X.2019.1584534"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Develops adaptive strategies for two objective functions, one of them the expected quadratic shortfall."
+  - title: "Inefficient Dynamic Portfolio Strategies or How to Throw Away a Million Dollars in the Stock Market"
+    authors:
+      - "Philip H. Dybvig"
+    id: "https://doi.org/10.1093/rfs/1.1.67"
+    type: paper
+    location: "doi:10.1093/rfs/1.1.67"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Measures the inefficiency of path-dependent strategies in frictionless complete markets."
+  - title: "On dynamic investment strategies"
+    authors:
+      - "John C. Cox"
+      - "Hayne E. Leland"
+    id: "https://doi.org/10.1016/S0165-1889(99)00095-0"
+    type: paper
+    location: "doi:10.1016/S0165-1889(99)00095-0"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Studies dynamic strategies when the stock price follows a multiplicative random walk."
+  - title: "Labor supply flexibility and portfolio choice in a life cycle model"
+    authors:
+      - "Zvi Bodie"
+      - "Robert C. Merton"
+      - "William F. Samuelson"
+    id: "https://doi.org/10.1016/0165-1889(92)90044-F"
+    type: paper
+    location: "doi:10.1016/0165-1889(92)90044-F"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Studies how the choice between labor and leisure changes portfolio and consumption decisions over the life cycle."
+  - title: "Optimal Consumption and Portfolio Choice with Borrowing Constraints"
+    authors:
+      - "Jean-Luc Vila"
+      - "Thaleia Zariphopoulou"
+    id: "https://doi.org/10.1006/jeth.1997.2285"
+    type: paper
+    location: "doi:10.1006/jeth.1997.2285"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Studies the consumption and portfolio choice of an infinitely lived agent who faces a borrowing constraint."
+  - title: "Simple explicit formula for near-optimal stochastic lifestyling"
+    authors:
+      - "Aleš Černý"
+      - "Igor Melicherčík"
+    id: "https://doi.org/10.1016/j.ejor.2019.12.032"
+    type: paper
+    location: "doi:10.1016/j.ejor.2019.12.032"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Gives near-optimal balance-dependent rules for a pension saver."
+  - title: "An Explicit Option-Based Strategy That Outperforms Dollar Cost Averaging"
+    authors:
+      - "Steven Vanduffel"
+      - "Ales Ahcan"
+      - "Luc Henrard"
+      - "Mateusz Maj"
+    id: "https://doi.org/10.1142/S0219024912500136"
+    type: paper
+    location: "doi:10.1142/S0219024912500136"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Improves dollar cost averaging with a static portfolio of path-independent options."
+  - title: "Explicit Representation of Cost-Efficient Strategies"
+    authors:
+      - "Carole Bernard"
+      - "Phelim P. Boyle"
+      - "Steven Vanduffel"
+    id: "https://doi.org/10.3917/fina.352.0005"
+    type: paper
+    location: "doi:10.3917/fina.352.0005"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The abstract proposes derivatives that dominate any strategy that is not cost-efficient, in first- or second-order stochastic dominance."
+  - title: "Dynamic preferences for popular investment strategies in pension funds"
+    authors:
+      - "Carole Bernard"
+      - "Minsuk Kwak"
+    id: "https://doi.org/10.1080/03461238.2014.954606"
+    type: paper
+    location: "doi:10.1080/03461238.2014.954606"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Infers preferences from dynamic investment strategies. The published abstract says that in the Black-Scholes market with deterministic parameters traditional life-cycle funds are optimal for no expected utility maximizer, while an investor with a SAHARA utility chooses a time-decreasing allocation to risky assets."
+  - title: "The cost of uninformed market timing"
+    authors:
+      - "Moshe Levy"
+    id: "https://doi.org/10.1016/j.ejor.2025.05.014"
+    type: paper
+    location: "doi:10.1016/j.ejor.2025.05.014"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Compares all-or-nothing switching with constant fractions for one stake by first-order stochastic dominance as the horizon grows, for a bounded proportion of periods in the stock (Theorem 1)."
+  - title: "Stochastic Orders"
+    authors:
+      - "Moshe Shaked"
+      - "J. George Shanthikumar"
+    id: "https://doi.org/10.1007/978-0-387-34675-5"
+    type: book
+    location: "doi:10.1007/978-0-387-34675-5"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Theorem 3.A.35 orders linear combinations of exchangeable random variables in the convex order by majorization of the coefficients."
+
+related_formalizations: []
+
+status:
+  scope: "All 11 theorems of comparator.json are proved without extra hypotheses: no cited result is assumed. The proofs are in AgeBasedAllocationDominatedRegularSaver/ and use 0 sorry, 0 native_decide and only the axioms propext, Classical.choice and Quot.sound; AgeBasedAllocationDominatedRegularSaver/Verify.lean queries the axioms of 224 public theorems, the 11 compared ones among them, and of 26 definitions. Challenge.lean states the 11 theorems with 11 intentional sorry placeholders. AgeBasedAllocationDominatedRegularSaver/Sanity.lean has a witness for the hypotheses of each compared theorem and at least one holding and one failing test for each of the 18 definitions and structures in Defs.lean."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Lean 4.35.0 and Mathlib v4.35.0, built on a cloud machine."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build machine"
+      prompting_notes: "The statements were written first and the proofs after them. Prompts and session logs are not in this archive."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "Dates are numbered from 0 to n - 1 in Lean and from 1 to n in the text. Positivity of the returns is asked almost surely, so the statements that use it hold almost surely. A utility on (0, ∞) is a real function whose values on (0, ∞) alone are used. An expectation that may be -∞ is the integral of the positive part minus the integral of the negative part, as an extended real number. Some proof steps differ from the written proof; sources/lean-proof.md lists them."
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: "The Lean kernel checks the proofs. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "AgeBasedAllocationDominatedRegularSaver"
+  theorems:
+    - name: "age_rule_classification"
+      informal: "Let n ≥ 3, let the deposits c_1, …, c_n be positive and let the returns be admissible. An age-based rule with shares z_1, …, z_n in [0, 1] is undominated if and only if z_1 = … = z_n = 0, or z_1 = … = z_{n-1} = 1 and z_n ≥ b/(b + c_n), read as z_n ≥ 1 if b = ∞. The linear glide path is dominated, and so is every constant share s with 0 < s < 1."
+    - name: "ageRule_characterization"
+      informal: "Let the deposits be positive, let the returns be almost surely positive and let z_1, …, z_n lie in [0, 1]. The age-based rule satisfies X_i = z_i B_i for its own balance B_i, it is the only policy over the n dates that does so on every path, and it is feasible."
+    - name: "maxBalance_characterization"
+      informal: "Let n ≥ 2, let the deposits be positive and let the returns be admissible. Under the all-stock rule the balance B_{n-1} has essential supremum b, and B_{n-1} ≤ b almost surely for every feasible policy. For unit deposits b = 1 + u + … + u^(n-2), and the cutoff is b/(b + 1) if b < ∞."
+    - name: "two_date_shift_dominates"
+      informal: "Let the deposits be positive, let the returns be admissible, let z_1, …, z_n lie in [0, 1] and let i and i + 1 be two consecutive dates among the n dates. The policy X' that equals the rule before date i, holds z_i B_i - e at date i and z_{i+1} B_{i+1} + e at date i + 1, with the balances of the original rule, and holds the shares z_j of its own balance at every later date, is feasible. If P(e ≠ 0) > 0, it dominates the rule."
+    - name: "exists_active_shift"
+      informal: "Let n ≥ 3, let the deposits be positive and let the returns be admissible. If an age-based rule with shares in [0, 1] is not on the list of Theorem 1, then P(e ≠ 0) > 0 for some two consecutive dates i and i + 1."
+    - name: "glide_path_replacement"
+      informal: "Let n ≥ 3, let all deposits be 1 and let the returns be admissible. For the linear glide path and the last two dates, e = W_{n-2}/(2n) almost surely. The policy X' equals the glide path before date n - 1, and almost surely it holds 2 B_{n-1}/n - W_{n-2}/(2n) at date n - 1 and B_n/n + W_{n-2}/(2n) at date n, with the wealth and balances of the glide path. It is feasible, it dominates the glide path, and the mean of final wealth is unchanged. If E R^2 < ∞, both final wealths have finite variances and the variance falls by exactly Var(R) E[W_{n-2}^2]/(2n^2)."
+    - name: "constant_share_replacement"
+      informal: "Let n ≥ 3, let all deposits be 1, let the returns be admissible, let 0 < s < 1 and put f = min(s/2, 1 - s). For the constant share s and the first two dates, e = -f. The policy X' holds s + f at date 1, s B_2 - f at date 2, with the balance B_2 of the original rule, and the share s of its own balance at every later date. It is feasible, it dominates the constant share, and the mean of final wealth is unchanged. If E R^2 < ∞, both final wealths have finite variances, and if also s ≤ 2/3, the variance falls by exactly (s^2 Var(R)/2) (E[(1 + s(R - 1))^2])^(n-2)."
+    - name: "glide_path_variance_example"
+      informal: "For n = 3, unit deposits and independent returns equal to 1/2 or 2 with probability 1/2 each, the replacement lowers the variance of the final wealth of the linear glide path by exactly 17/256."
+    - name: "two_date_classification"
+      informal: "Let n = 2, let the deposits be positive and let the returns be admissible. An age-based rule with shares z_1, z_2 in [0, 1] is undominated if and only if z_2 (c_1 + c_2) = z_1 c_1, or z_1 = 1 and z_2 ≥ c_1/(c_1 + c_2)."
+    - name: "three_dates_needed"
+      informal: "Let n = 2, let both deposits be 1 and let the returns be admissible. The linear rule (1, 1/2) is undominated. The rule (1/2, 1/4) is undominated too, although it is not on the list of Theorem 1 read at n = 2."
+    - name: "exchangeable_returns_replacements"
+      informal: "Let n ≥ 3 and let all deposits be 1. Let (R_1, …, R_n) be almost surely positive and exchangeable with E[R_1^n] < ∞ and P(R_1 ≠ R_2) > 0; independence is not assumed. The two policies of the Corollary are still feasible and still dominate the linear glide path and every constant share s with 0 < s < 1."

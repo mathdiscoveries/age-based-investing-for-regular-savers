@@ -1,0 +1,516 @@
+'AgeBasedAllocationDominatedRegularSaver.age_rule_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.ageRule_characterization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.maxBalance_characterization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.two_date_shift_dominates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.exists_active_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.glide_path_replacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.constant_share_replacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.glide_path_variance_example' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.two_date_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.three_dates_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.exchangeable_returns_replacements' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.wealth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.extendedMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.IsDominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.ExchangeableReturns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.feedbackWealth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.feedbackPolicy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.ageRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shiftGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shiftAmount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shiftPolicy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.glideShares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.returnSup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.maxBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.cutoffShare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.wealth_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.balance_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.wealth_feedbackPolicy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.feedbackPolicy_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.ageRule_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.wealth_ageRule_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.wealth_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.wealth_ageRule_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.eq_ageRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.linear_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shiftPolicy_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shiftPolicy_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shiftPolicy_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shiftPolicy_of_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shiftPolicy_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.wealth_shiftPolicy_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.wealth_shiftPolicy_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.wealth_shiftPolicy_of_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.swapReturns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.swapReturns_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.swapReturns_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.swapReturns_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.wealth_swap_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.wealth_sub_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.IsPast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.IsPast.const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.IsPast.coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.IsPast.comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.IsPast.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.IsPast.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.IsPast.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.IsPast.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.IsPast.measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.IsPast.wealth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.IsPast.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.isPast_ageRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shiftFun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.measurable_shiftFun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shiftAmount_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.isPast_shiftAmount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.isPast_shiftPolicy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.step_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.wealth_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shift_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.ae_forall_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Feasible.isPast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Feasible.constraints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Feasible.wealth_isPast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.feasible_ageRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.feasible_shiftPolicy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.extendedMean_of_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.enorm_eq_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.integrable_of_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.extendedMean_le_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.integrable_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.utility_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.exists_measurable_utility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.aestronglyMeasurable_utility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.lintegral_utility_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.dominates_of_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.growth_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Feasible.integrable_wealth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Feasible.wealth_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Feasible.wealth_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.exists_wealth_function' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shiftWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.measurable_shiftWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shiftWeight_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shift_dominates_of_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.DependsOnDates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.IsPast.dependsOnDates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.DependsOnDates.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.dependsOnDates_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.DependsOnDates.measurable'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.indepFun_of_dates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.exists_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.integrable_prod_dates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.swap_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.ExchangeableReturns.identDistrib' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.ExchangeableReturns.integrable_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.exchangeable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.integrable_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.integrable_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.differ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.nonneg_of_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.shift_dominates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.measure_lt_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.essSup_mul_of_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.essSup_add_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.balanceBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.balanceBound_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.balanceBound_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.maxBalance_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.returnSup_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.le_returnSup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.one_le_returnSup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.essSup_balance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.balance_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.maxBalance_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.not_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.balance_not_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.gap_of_inactive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.balance_congr_shares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.cutoffShare_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.list_of_inactive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.strictConcaveOn_neg_exp_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.not_isDominated_of_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.wealth_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.cash_undominated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.integral_past_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.mean_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.stock_undominated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.exists_power_utility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.tangent_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.tangent_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.power_monotoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.power_concaveOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.measurable_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.marginal_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.integrable_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.exists_loss_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.exists_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.wealth_sub_ageRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.cashAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.cashAt_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.cashAt_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.balance_sub_cashAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.marginal_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.growth_le_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.integrable_of_extendedMean_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.integral_mul_marginal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.undominated_of_conditions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.wealth_ge_grown' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.grown_balance_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.cutoff_undominated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.line_undominated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.dominated_of_active' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.exists_active' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.undominated_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.glideShares_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.glide_dominated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.constant_dominated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.cutoffShare_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.two_dates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.swap_identDistrib' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.mean_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.memLp_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.memLp_wealth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.integral_sq_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.variance_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shiftGap_glide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shiftAmount_glide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shiftGap_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.shiftAmount_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.ExchangeableReturns.differ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.ExchangeableReturns.shift_dominates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.glide_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.const_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.measure_pos_of_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.glide_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.constant_facts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.two_point_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.two_point_identDistrib' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.two_point_admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.exists_two_point_returns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.age_rule_classification_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.ageRule_characterization_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.maxBalance_characterization_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.two_date_shift_dominates_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.exists_active_shift_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.glide_path_replacement_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.constant_share_replacement_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.glide_path_variance_example_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.two_date_classification_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.three_dates_needed_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.exchangeable_returns_replacements_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.wealth_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.wealth_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.balance_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.balance_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.feasible_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.feasible_fails_borrowing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.feasible_fails_short_sale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.feasible_fails_foresight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.extendedMean_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.extendedMean_holds_bot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.extendedMean_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.dominates_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.dominates_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.isDominated_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.isDominated_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.admissibleReturns_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.admissibleReturns_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.exchangeableReturns_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.exchangeableReturns_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.feedbackWealth_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.feedbackWealth_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.feedbackPolicy_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.feedbackPolicy_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.ageRule_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.ageRule_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.glideShares_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.glideShares_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.shiftGap_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.shiftGap_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.shiftAmount_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.shiftAmount_holds_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.shiftAmount_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.shiftPolicy_holds_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.shiftPolicy_holds_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.shiftPolicy_holds_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.shiftPolicy_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.returnSup_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.returnSup_holds_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.returnSup_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.maxBalance_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.maxBalance_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.cutoffShare_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.cutoffShare_holds_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AgeBasedAllocationDominatedRegularSaver.Sanity.cutoffShare_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

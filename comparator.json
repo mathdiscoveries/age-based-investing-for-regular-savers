@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AgeBasedAllocationDominatedRegularSaver.age_rule_classification",
+    "AgeBasedAllocationDominatedRegularSaver.ageRule_characterization",
+    "AgeBasedAllocationDominatedRegularSaver.maxBalance_characterization",
+    "AgeBasedAllocationDominatedRegularSaver.two_date_shift_dominates",
+    "AgeBasedAllocationDominatedRegularSaver.exists_active_shift",
+    "AgeBasedAllocationDominatedRegularSaver.glide_path_replacement",
+    "AgeBasedAllocationDominatedRegularSaver.constant_share_replacement",
+    "AgeBasedAllocationDominatedRegularSaver.glide_path_variance_example",
+    "AgeBasedAllocationDominatedRegularSaver.two_date_classification",
+    "AgeBasedAllocationDominatedRegularSaver.three_dates_needed",
+    "AgeBasedAllocationDominatedRegularSaver.exchangeable_returns_replacements"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

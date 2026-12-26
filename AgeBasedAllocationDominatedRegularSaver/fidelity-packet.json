@@ -1,0 +1,567 @@
+{
+  "definitions": [
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "measurable",
+              "type": "∀ i < n, Measurable (R i)"
+            },
+            {
+              "binder": "explicit",
+              "name": "positive",
+              "type": "∀ i < n, ∀ᵐ (ω : Ω) ∂P, 0 < R i ω"
+            },
+            {
+              "binder": "explicit",
+              "name": "independent",
+              "type": "ProbabilityTheory.iIndepFun (fun (i : Fin n) => R ↑i) P",
+              "type_typed": "ProbabilityTheory.iIndepFun (fun (i : Fin n) => R (↑i : ℕ)) P"
+            },
+            {
+              "binder": "explicit",
+              "name": "identical",
+              "type": "∀ i < n, ProbabilityTheory.IdentDistrib (R i) (R 0) P P"
+            },
+            {
+              "binder": "explicit",
+              "name": "integrable",
+              "type": "MeasureTheory.Integrable (R 0) P"
+            },
+            {
+              "binder": "explicit",
+              "name": "one_lt_mean",
+              "type": "1 < ∫ (ω : Ω), R 0 ω ∂P"
+            },
+            {
+              "binder": "explicit",
+              "name": "loss_possible",
+              "type": "0 < P {ω : Ω | R 0 ω < 1}",
+              "type_typed": "0 < (P : Set Ω → ENNReal) {ω : Ω | R 0 ω < 1}"
+            },
+            {
+              "binder": "explicit",
+              "name": "not_constant",
+              "type": "∀ (a : ℝ), ¬R 0 =ᵐ[P] fun (x : Ω) => a"
+            }
+          ],
+          "name": "AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.mk",
+          "type": "∀ {Ω : Type u} [inst : MeasurableSpace Ω] {P : MeasureTheory.Measure Ω} {n : ℕ} {R : ℕ → Ω → ℝ},\n  (∀ i < n, Measurable (R i)) →\n    (∀ i < n, ∀ᵐ (ω : Ω) ∂P, 0 < R i ω) →\n      ProbabilityTheory.iIndepFun (fun (i : Fin n) => R ↑i) P →\n        (∀ i < n, ProbabilityTheory.IdentDistrib (R i) (R 0) P P) →\n          MeasureTheory.Integrable (R 0) P →\n            1 < ∫ (ω : Ω), R 0 ω ∂P →\n              0 < P {ω : Ω | R 0 ω < 1} →\n                (∀ (a : ℝ), ¬R 0 =ᵐ[P] fun (x : Ω) => a) →\n                  AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P n R"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "measurable",
+          "projection": "AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.measurable",
+          "type": "∀ i < n, Measurable (R i)"
+        },
+        {
+          "binder": "explicit",
+          "name": "positive",
+          "projection": "AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.positive",
+          "type": "∀ i < n, ∀ᵐ (ω : Ω) ∂P, 0 < R i ω"
+        },
+        {
+          "binder": "explicit",
+          "name": "independent",
+          "projection": "AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.independent",
+          "type": "ProbabilityTheory.iIndepFun (fun (i : Fin n) => R ↑i) P",
+          "type_typed": "ProbabilityTheory.iIndepFun (fun (i : Fin n) => R (↑i : ℕ)) P"
+        },
+        {
+          "binder": "explicit",
+          "name": "identical",
+          "projection": "AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.identical",
+          "type": "∀ i < n, ProbabilityTheory.IdentDistrib (R i) (R 0) P P"
+        },
+        {
+          "binder": "explicit",
+          "name": "integrable",
+          "projection": "AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.integrable",
+          "type": "MeasureTheory.Integrable (R 0) P"
+        },
+        {
+          "binder": "explicit",
+          "name": "one_lt_mean",
+          "projection": "AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.one_lt_mean",
+          "type": "1 < ∫ (ω : Ω), R 0 ω ∂P"
+        },
+        {
+          "binder": "explicit",
+          "name": "loss_possible",
+          "projection": "AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.loss_possible",
+          "type": "0 < P {ω : Ω | R 0 ω < 1}",
+          "type_typed": "0 < (P : Set Ω → ENNReal) {ω : Ω | R 0 ω < 1}"
+        },
+        {
+          "binder": "explicit",
+          "name": "not_constant",
+          "projection": "AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.not_constant",
+          "type": "∀ (a : ℝ), ¬R 0 =ᵐ[P] fun (x : Ω) => a"
+        }
+      ],
+      "kind": "structure",
+      "name": "AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns",
+      "type": "{Ω : Type u} → [inst : MeasurableSpace Ω] → MeasureTheory.Measure Ω → ℕ → (ℕ → Ω → ℝ) → Prop"
+    },
+    {
+      "kind": "def",
+      "name": "AgeBasedAllocationDominatedRegularSaver.Dominates",
+      "type": "{Ω : Type u} → [inst : MeasurableSpace Ω] → MeasureTheory.Measure Ω → (Ω → ℝ) → (Ω → ℝ) → Prop",
+      "value": "fun {Ω : Type u} [MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) (W' W : Ω → ℝ) =>\n  (∀ (U : ℝ → ℝ),\n      MonotoneOn U (Set.Ioi 0) →\n        ConcaveOn ℝ (Set.Ioi 0) U →\n          (AgeBasedAllocationDominatedRegularSaver.extendedMean P fun (ω : Ω) => U (W ω)) ≤\n            AgeBasedAllocationDominatedRegularSaver.extendedMean P fun (ω : Ω) => U (W' ω)) ∧\n    ∀ (U : ℝ → ℝ),\n      StrictMonoOn U (Set.Ioi 0) →\n        StrictConcaveOn ℝ (Set.Ioi 0) U →\n          MeasureTheory.Integrable (fun (ω : Ω) => U (W ω)) P →\n            MeasureTheory.Integrable (fun (ω : Ω) => U (W' ω)) P → ∫ (ω : Ω), U (W ω) ∂P < ∫ (ω : Ω), U (W' ω) ∂P"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "measurable",
+              "type": "∀ i < n, Measurable (R i)"
+            },
+            {
+              "binder": "explicit",
+              "name": "positive",
+              "type": "∀ i < n, ∀ᵐ (ω : Ω) ∂P, 0 < R i ω"
+            },
+            {
+              "binder": "explicit",
+              "name": "exchangeable",
+              "type": "∀ (σ : Equiv.Perm (Fin n)), MeasureTheory.Measure.map (fun (ω : Ω) (i : Fin n) => R (↑(σ i)) ω) P = MeasureTheory.Measure.map (fun (ω : Ω) (i : Fin n) => R (↑i) ω) P",
+              "type_typed": "∀ (σ : Equiv.Perm (Fin n)), MeasureTheory.Measure.map (fun (ω : Ω) (i : Fin n) => R (↑((σ : Fin n → Fin n) i) : ℕ) ω) P = MeasureTheory.Measure.map (fun (ω : Ω) (i : Fin n) => R (↑i : ℕ) ω) P"
+            },
+            {
+              "binder": "explicit",
+              "name": "integrable_pow",
+              "type": "MeasureTheory.Integrable (fun (ω : Ω) => R 0 ω ^ n) P"
+            },
+            {
+              "binder": "explicit",
+              "name": "not_tied",
+              "type": "0 < P {ω : Ω | R 0 ω ≠ R 1 ω}",
+              "type_typed": "0 < (P : Set Ω → ENNReal) {ω : Ω | R 0 ω ≠ R 1 ω}"
+            }
+          ],
+          "name": "AgeBasedAllocationDominatedRegularSaver.ExchangeableReturns.mk",
+          "type": "∀ {Ω : Type u} [inst : MeasurableSpace Ω] {P : MeasureTheory.Measure Ω} {n : ℕ} {R : ℕ → Ω → ℝ},\n  (∀ i < n, Measurable (R i)) →\n    (∀ i < n, ∀ᵐ (ω : Ω) ∂P, 0 < R i ω) →\n      (∀ (σ : Equiv.Perm (Fin n)),\n          MeasureTheory.Measure.map (fun (ω : Ω) (i : Fin n) => R (↑(σ i)) ω) P =\n            MeasureTheory.Measure.map (fun (ω : Ω) (i : Fin n) => R (↑i) ω) P) →\n        MeasureTheory.Integrable (fun (ω : Ω) => R 0 ω ^ n) P →\n          0 < P {ω : Ω | R 0 ω ≠ R 1 ω} → AgeBasedAllocationDominatedRegularSaver.ExchangeableReturns P n R"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "measurable",
+          "projection": "AgeBasedAllocationDominatedRegularSaver.ExchangeableReturns.measurable",
+          "type": "∀ i < n, Measurable (R i)"
+        },
+        {
+          "binder": "explicit",
+          "name": "positive",
+          "projection": "AgeBasedAllocationDominatedRegularSaver.ExchangeableReturns.positive",
+          "type": "∀ i < n, ∀ᵐ (ω : Ω) ∂P, 0 < R i ω"
+        },
+        {
+          "binder": "explicit",
+          "name": "exchangeable",
+          "projection": "AgeBasedAllocationDominatedRegularSaver.ExchangeableReturns.exchangeable",
+          "type": "∀ (σ : Equiv.Perm (Fin n)), MeasureTheory.Measure.map (fun (ω : Ω) (i : Fin n) => R (↑(σ i)) ω) P = MeasureTheory.Measure.map (fun (ω : Ω) (i : Fin n) => R (↑i) ω) P",
+          "type_typed": "∀ (σ : Equiv.Perm (Fin n)), MeasureTheory.Measure.map (fun (ω : Ω) (i : Fin n) => R (↑((σ : Fin n → Fin n) i) : ℕ) ω) P = MeasureTheory.Measure.map (fun (ω : Ω) (i : Fin n) => R (↑i : ℕ) ω) P"
+        },
+        {
+          "binder": "explicit",
+          "name": "integrable_pow",
+          "projection": "AgeBasedAllocationDominatedRegularSaver.ExchangeableReturns.integrable_pow",
+          "type": "MeasureTheory.Integrable (fun (ω : Ω) => R 0 ω ^ n) P"
+        },
+        {
+          "binder": "explicit",
+          "name": "not_tied",
+          "projection": "AgeBasedAllocationDominatedRegularSaver.ExchangeableReturns.not_tied",
+          "type": "0 < P {ω : Ω | R 0 ω ≠ R 1 ω}",
+          "type_typed": "0 < (P : Set Ω → ENNReal) {ω : Ω | R 0 ω ≠ R 1 ω}"
+        }
+      ],
+      "kind": "structure",
+      "name": "AgeBasedAllocationDominatedRegularSaver.ExchangeableReturns",
+      "type": "{Ω : Type u} → [inst : MeasurableSpace Ω] → MeasureTheory.Measure Ω → ℕ → (ℕ → Ω → ℝ) → Prop"
+    },
+    {
+      "kind": "def",
+      "name": "AgeBasedAllocationDominatedRegularSaver.Feasible",
+      "type": "{Ω : Type u} → [inst : MeasurableSpace Ω] → MeasureTheory.Measure Ω → ℕ → (ℕ → ℝ) → (ℕ → Ω → ℝ) → (ℕ → Ω → ℝ) → Prop",
+      "value": "fun {Ω : Type u} [MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) (n : ℕ) (c : ℕ → ℝ) (R X : ℕ → Ω → ℝ) =>\n  ∀ i < n,\n    (∃ (φ : (Fin i → ℝ) → ℝ), Measurable φ ∧ ∀ (ω : Ω), X i ω = φ fun (j : Fin i) => R (↑j) ω) ∧\n      ∀ᵐ (ω : Ω) ∂P, 0 ≤ X i ω ∧ X i ω ≤ AgeBasedAllocationDominatedRegularSaver.balance c R X i ω",
+      "value_typed": "fun {Ω : Type u} [MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) (n : ℕ) (c : ℕ → ℝ) (R X : ℕ → Ω → ℝ) =>\n  ∀ i < n,\n    (∃ (φ : (Fin i → ℝ) → ℝ), Measurable φ ∧ ∀ (ω : Ω), X i ω = φ fun (j : Fin i) => R (↑j : ℕ) ω) ∧\n      ∀ᵐ (ω : Ω) ∂P, 0 ≤ X i ω ∧ X i ω ≤ AgeBasedAllocationDominatedRegularSaver.balance c R X i ω"
+    },
+    {
+      "kind": "def",
+      "name": "AgeBasedAllocationDominatedRegularSaver.IsDominated",
+      "type": "{Ω : Type u} → [inst : MeasurableSpace Ω] → MeasureTheory.Measure Ω → ℕ → (ℕ → ℝ) → (ℕ → Ω → ℝ) → (ℕ → Ω → ℝ) → Prop",
+      "value": "fun {Ω : Type u} [MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) (n : ℕ) (c : ℕ → ℝ) (R X : ℕ → Ω → ℝ) =>\n  ∃ (X' : ℕ → Ω → ℝ),\n    AgeBasedAllocationDominatedRegularSaver.Feasible P n c R X' ∧\n      AgeBasedAllocationDominatedRegularSaver.Dominates P (AgeBasedAllocationDominatedRegularSaver.wealth c R X' n)\n        (AgeBasedAllocationDominatedRegularSaver.wealth c R X n)"
+    },
+    {
+      "kind": "def",
+      "name": "AgeBasedAllocationDominatedRegularSaver.ageRule",
+      "type": "{Ω : Type u} → (ℕ → ℝ) → (ℕ → Ω → ℝ) → (ℕ → ℝ) → ℕ → Ω → ℝ",
+      "value": "fun {Ω : Type u} (c : ℕ → ℝ) (R : ℕ → Ω → ℝ) (z : ℕ → ℝ) =>\n  AgeBasedAllocationDominatedRegularSaver.feedbackPolicy c R fun (i : ℕ) (x : Ω) (B : ℝ) => z i * B"
+    },
+    {
+      "kind": "def",
+      "name": "AgeBasedAllocationDominatedRegularSaver.balance",
+      "type": "{Ω : Type u} → (ℕ → ℝ) → (ℕ → Ω → ℝ) → (ℕ → Ω → ℝ) → ℕ → Ω → ℝ",
+      "value": "fun {Ω : Type u} (c : ℕ → ℝ) (R X : ℕ → Ω → ℝ) (i : ℕ) (ω : Ω) =>\n  AgeBasedAllocationDominatedRegularSaver.wealth c R X i ω + c i"
+    },
+    {
+      "kind": "def",
+      "name": "AgeBasedAllocationDominatedRegularSaver.cutoffShare",
+      "type": "{Ω : Type u} → [inst : MeasurableSpace Ω] → MeasureTheory.Measure Ω → ℕ → (ℕ → ℝ) → (ℕ → Ω → ℝ) → ℝ",
+      "value": "fun {Ω : Type u} [MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) (n : ℕ) (c : ℕ → ℝ) (R : ℕ → Ω → ℝ) =>\n  if AgeBasedAllocationDominatedRegularSaver.maxBalance P n c R = ⊤ then 1\n  else\n    (AgeBasedAllocationDominatedRegularSaver.maxBalance P n c R).toReal /\n      ((AgeBasedAllocationDominatedRegularSaver.maxBalance P n c R).toReal + c (n - 1))"
+    },
+    {
+      "kind": "def",
+      "name": "AgeBasedAllocationDominatedRegularSaver.extendedMean",
+      "type": "{Ω : Type u} → [inst : MeasurableSpace Ω] → MeasureTheory.Measure Ω → (Ω → ℝ) → EReal",
+      "value": "fun {Ω : Type u} [MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) (Y : Ω → ℝ) =>\n  ↑(∫⁻ (ω : Ω), ENNReal.ofReal (Y ω) ∂P) - ↑(∫⁻ (ω : Ω), ENNReal.ofReal (-Y ω) ∂P)",
+      "value_typed": "fun {Ω : Type u} [MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) (Y : Ω → ℝ) =>\n  (↑(∫⁻ (ω : Ω), ENNReal.ofReal (Y ω) ∂P) : EReal) - (↑(∫⁻ (ω : Ω), ENNReal.ofReal (-Y ω) ∂P) : EReal)"
+    },
+    {
+      "kind": "def",
+      "name": "AgeBasedAllocationDominatedRegularSaver.feedbackPolicy",
+      "type": "{Ω : Type u} → (ℕ → ℝ) → (ℕ → Ω → ℝ) → (ℕ → Ω → ℝ → ℝ) → ℕ → Ω → ℝ",
+      "value": "fun {Ω : Type u} (c : ℕ → ℝ) (R : ℕ → Ω → ℝ) (H : ℕ → Ω → ℝ → ℝ) (i : ℕ) (ω : Ω) =>\n  H i ω (AgeBasedAllocationDominatedRegularSaver.feedbackWealth c R H i ω + c i)"
+    },
+    {
+      "equations": [
+        {
+          "name": "AgeBasedAllocationDominatedRegularSaver.feedbackWealth.eq_1",
+          "statement": "∀ {Ω : Type u} (c : ℕ → ℝ) (R : ℕ → Ω → ℝ) (H : ℕ → Ω → ℝ → ℝ), AgeBasedAllocationDominatedRegularSaver.feedbackWealth c R H 0 = fun (x : Ω) => 0"
+        },
+        {
+          "name": "AgeBasedAllocationDominatedRegularSaver.feedbackWealth.eq_2",
+          "statement": "∀ {Ω : Type u} (c : ℕ → ℝ) (R : ℕ → Ω → ℝ) (H : ℕ → Ω → ℝ → ℝ) (i : ℕ), AgeBasedAllocationDominatedRegularSaver.feedbackWealth c R H i.succ = fun (ω : Ω) => AgeBasedAllocationDominatedRegularSaver.feedbackWealth c R H i ω + c i + H i ω (AgeBasedAllocationDominatedRegularSaver.feedbackWealth c R H i ω + c i) * (R i ω - 1)"
+        }
+      ],
+      "kind": "def",
+      "name": "AgeBasedAllocationDominatedRegularSaver.feedbackWealth",
+      "type": "{Ω : Type u} → (ℕ → ℝ) → (ℕ → Ω → ℝ) → (ℕ → Ω → ℝ → ℝ) → ℕ → Ω → ℝ",
+      "value": "fun {Ω : Type u} (c : ℕ → ℝ) (R : ℕ → Ω → ℝ) (H : ℕ → Ω → ℝ → ℝ) (x : ℕ) =>\n  Nat.brecOn (motive := fun (x : ℕ) => Ω → ℝ) x (AgeBasedAllocationDominatedRegularSaver.feedbackWealth._f c R H)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "AgeBasedAllocationDominatedRegularSaver.glideShares",
+      "type": "ℕ → ℕ → ℝ",
+      "value": "fun (n j : ℕ) => (↑n - ↑j) / ↑n",
+      "value_typed": "fun (n j : ℕ) => ((↑n : ℝ) - (↑j : ℝ)) / (↑n : ℝ)"
+    },
+    {
+      "kind": "def",
+      "name": "AgeBasedAllocationDominatedRegularSaver.maxBalance",
+      "type": "{Ω : Type u} → [inst : MeasurableSpace Ω] → MeasureTheory.Measure Ω → ℕ → (ℕ → ℝ) → (ℕ → Ω → ℝ) → ENNReal",
+      "value": "fun {Ω : Type u} [MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) (n : ℕ) (c : ℕ → ℝ) (R : ℕ → Ω → ℝ) =>\n  ∑ j ∈ Finset.range (n - 1), ENNReal.ofReal (c j) * AgeBasedAllocationDominatedRegularSaver.returnSup P R ^ (n - 2 - j)"
+    },
+    {
+      "kind": "def",
+      "name": "AgeBasedAllocationDominatedRegularSaver.returnSup",
+      "type": "{Ω : Type u} → [inst : MeasurableSpace Ω] → MeasureTheory.Measure Ω → (ℕ → Ω → ℝ) → ENNReal",
+      "value": "fun {Ω : Type u} [MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) (R : ℕ → Ω → ℝ) =>\n  essSup (fun (ω : Ω) => ENNReal.ofReal (R 0 ω)) P"
+    },
+    {
+      "equations": [
+        {
+          "name": "AgeBasedAllocationDominatedRegularSaver.shiftAmount.eq_1",
+          "statement": "∀ {Ω : Type u} (c : ℕ → ℝ) (R : ℕ → Ω → ℝ) (z : ℕ → ℝ) (i : ℕ) (ω : Ω), AgeBasedAllocationDominatedRegularSaver.shiftAmount c R z i ω = if 0 ≤ AgeBasedAllocationDominatedRegularSaver.shiftGap c R z i ω then AgeBasedAllocationDominatedRegularSaver.shiftGap c R z i ω / 2 else -min (-AgeBasedAllocationDominatedRegularSaver.shiftGap c R z i ω / 2) ((1 - z i) * AgeBasedAllocationDominatedRegularSaver.balance c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R z) i ω)"
+        }
+      ],
+      "kind": "def",
+      "name": "AgeBasedAllocationDominatedRegularSaver.shiftAmount",
+      "type": "{Ω : Type u} → (ℕ → ℝ) → (ℕ → Ω → ℝ) → (ℕ → ℝ) → ℕ → Ω → ℝ",
+      "value": "fun {Ω : Type u} (c : ℕ → ℝ) (R : ℕ → Ω → ℝ) (z : ℕ → ℝ) (i : ℕ) (ω : Ω) =>\n  if 0 ≤ AgeBasedAllocationDominatedRegularSaver.shiftGap c R z i ω then\n    AgeBasedAllocationDominatedRegularSaver.shiftGap c R z i ω / 2\n  else\n    -min (-AgeBasedAllocationDominatedRegularSaver.shiftGap c R z i ω / 2)\n        ((1 - z i) *\n          AgeBasedAllocationDominatedRegularSaver.balance c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R z) i\n            ω)"
+    },
+    {
+      "kind": "def",
+      "name": "AgeBasedAllocationDominatedRegularSaver.shiftGap",
+      "type": "{Ω : Type u} → (ℕ → ℝ) → (ℕ → Ω → ℝ) → (ℕ → ℝ) → ℕ → Ω → ℝ",
+      "value": "fun {Ω : Type u} (c : ℕ → ℝ) (R : ℕ → Ω → ℝ) (z : ℕ → ℝ) (i : ℕ) (ω : Ω) =>\n  z i *\n      AgeBasedAllocationDominatedRegularSaver.balance c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R z) i ω -\n    z (i + 1) *\n      (AgeBasedAllocationDominatedRegularSaver.balance c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R z) i ω +\n        c (i + 1))"
+    },
+    {
+      "kind": "def",
+      "name": "AgeBasedAllocationDominatedRegularSaver.shiftPolicy",
+      "type": "{Ω : Type u} → (ℕ → ℝ) → (ℕ → Ω → ℝ) → (ℕ → ℝ) → ℕ → ℕ → Ω → ℝ",
+      "value": "fun {Ω : Type u} (c : ℕ → ℝ) (R : ℕ → Ω → ℝ) (z : ℕ → ℝ) (i : ℕ) =>\n  AgeBasedAllocationDominatedRegularSaver.feedbackPolicy c R fun (j : ℕ) (ω : Ω) (B : ℝ) =>\n    if j = i then\n      z i *\n          AgeBasedAllocationDominatedRegularSaver.balance c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R z) i\n            ω -\n        AgeBasedAllocationDominatedRegularSaver.shiftAmount c R z i ω\n    else\n      if j = i + 1 then\n        z (i + 1) *\n            AgeBasedAllocationDominatedRegularSaver.balance c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R z)\n              (i + 1) ω +\n          AgeBasedAllocationDominatedRegularSaver.shiftAmount c R z i ω\n      else z j * B"
+    },
+    {
+      "equations": [
+        {
+          "name": "AgeBasedAllocationDominatedRegularSaver.wealth.eq_1",
+          "statement": "∀ {Ω : Type u} (c : ℕ → ℝ) (R X : ℕ → Ω → ℝ), AgeBasedAllocationDominatedRegularSaver.wealth c R X 0 = fun (x : Ω) => 0"
+        },
+        {
+          "name": "AgeBasedAllocationDominatedRegularSaver.wealth.eq_2",
+          "statement": "∀ {Ω : Type u} (c : ℕ → ℝ) (R X : ℕ → Ω → ℝ) (i : ℕ), AgeBasedAllocationDominatedRegularSaver.wealth c R X i.succ = fun (ω : Ω) => AgeBasedAllocationDominatedRegularSaver.wealth c R X i ω + c i + X i ω * (R i ω - 1)"
+        }
+      ],
+      "kind": "def",
+      "name": "AgeBasedAllocationDominatedRegularSaver.wealth",
+      "type": "{Ω : Type u} → (ℕ → ℝ) → (ℕ → Ω → ℝ) → (ℕ → Ω → ℝ) → ℕ → Ω → ℝ",
+      "value": "fun {Ω : Type u} (c : ℕ → ℝ) (R X : ℕ → Ω → ℝ) (x : ℕ) =>\n  Nat.brecOn (motive := fun (x : ℕ) => Ω → ℝ) x (AgeBasedAllocationDominatedRegularSaver.wealth._f c R X)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.mk",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.rec",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.Dominates",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.age_rule_classification",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.constant_share_replacement",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.constant_share_replacement",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.constant_share_replacement",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.cutoffShare",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.cutoffShare",
+      "details": [
+        "ENNReal.toReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.cutoffShare",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.exchangeable_returns_replacements",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.exists_active_shift",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.glideShares",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.glide_path_replacement",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.glide_path_replacement",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.glide_path_replacement",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.glide_path_variance_example",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at ENNReal",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.maxBalance",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.maxBalance_characterization",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.maxBalance_characterization",
+      "details": [
+        "ENNReal.toReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.maxBalance_characterization",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.shiftAmount",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.three_dates_needed",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.three_dates_needed",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.two_date_classification",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "AgeBasedAllocationDominatedRegularSaver.ageRule_characterization",
+      "statement": "∀ {Ω : Type u} [inst : MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) (n : ℕ) (c : ℕ → ℝ), (∀ i < n, 0 < c i) → ∀ (R : ℕ → Ω → ℝ), (∀ i < n, ∀ᵐ (ω : Ω) ∂P, 0 < R i ω) → ∀ (z : ℕ → ℝ), (∀ i < n, 0 ≤ z i ∧ z i ≤ 1) → (∀ (i : ℕ) (ω : Ω), AgeBasedAllocationDominatedRegularSaver.ageRule c R z i ω = z i * AgeBasedAllocationDominatedRegularSaver.balance c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R z) i ω) ∧ (∀ (X : ℕ → Ω → ℝ), (∀ i < n, ∀ (ω : Ω), X i ω = z i * AgeBasedAllocationDominatedRegularSaver.balance c R X i ω) → ∀ i < n, X i = AgeBasedAllocationDominatedRegularSaver.ageRule c R z i) ∧ AgeBasedAllocationDominatedRegularSaver.Feasible P n c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R z)",
+      "statement_sha256": "eebd5e031db688224187141e16b252371faa34b552abc157dd7f4f0899b4c721"
+    },
+    {
+      "name": "AgeBasedAllocationDominatedRegularSaver.age_rule_classification",
+      "statement": "∀ {Ω : Type u} [inst : MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure P] (n : ℕ), 3 ≤ n → ∀ (c : ℕ → ℝ), (∀ i < n, 0 < c i) → ∀ (R : ℕ → Ω → ℝ), AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P n R → (∀ (z : ℕ → ℝ), (∀ i < n, 0 ≤ z i ∧ z i ≤ 1) → (¬AgeBasedAllocationDominatedRegularSaver.IsDominated P n c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R z) ↔ (∀ i < n, z i = 0) ∨ (∀ i < n - 1, z i = 1) ∧ AgeBasedAllocationDominatedRegularSaver.cutoffShare P n c R ≤ z (n - 1))) ∧ AgeBasedAllocationDominatedRegularSaver.IsDominated P n c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R (AgeBasedAllocationDominatedRegularSaver.glideShares n)) ∧ ∀ (s : ℝ), 0 < s → s < 1 → AgeBasedAllocationDominatedRegularSaver.IsDominated P n c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R fun (x : ℕ) => s)",
+      "statement_sha256": "1db4493363073ff56df2b0606e104eacc28ca90de5927309500ca715984b6fab"
+    },
+    {
+      "name": "AgeBasedAllocationDominatedRegularSaver.constant_share_replacement",
+      "statement": "∀ {Ω : Type u} [inst : MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure P] (n : ℕ),\n  3 ≤ n →\n    ∀ (R : ℕ → Ω → ℝ),\n      AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P n R →\n        ∀ (s : ℝ),\n          0 < s →\n            s < 1 →\n              have X := AgeBasedAllocationDominatedRegularSaver.ageRule (fun (x : ℕ) => 1) R fun (x : ℕ) => s;\n              have X' := AgeBasedAllocationDominatedRegularSaver.shiftPolicy (fun (x : ℕ) => 1) R (fun (x : ℕ) => s) 0;\n              have W := AgeBasedAllocationDominatedRegularSaver.wealth (fun (x : ℕ) => 1) R X;\n              have W' := AgeBasedAllocationDominatedRegularSaver.wealth (fun (x : ℕ) => 1) R X';\n              (∀ (ω : Ω), AgeBasedAllocationDominatedRegularSaver.shiftAmount (fun (x : ℕ) => 1) R (fun (x : ℕ) => s) 0 ω = -min (s / 2) (1 - s)) ∧ (∀ (ω : Ω), X' 0 ω = s + min (s / 2) (1 - s)) ∧ (∀ (ω : Ω), X' 1 ω = s * AgeBasedAllocationDominatedRegularSaver.balance (fun (x : ℕ) => 1) R X 1 ω - min (s / 2) (1 - s)) ∧ (∀ (j : ℕ), 2 ≤ j → ∀ (ω : Ω), X' j ω = s * AgeBasedAllocationDominatedRegularSaver.balance (fun (x : ℕ) => 1) R X' j ω) ∧ AgeBasedAllocationDominatedRegularSaver.Feasible P n (fun (x : ℕ) => 1) R X' ∧ AgeBasedAllocationDominatedRegularSaver.Dominates P (W' n) (W n) ∧ ∫ (ω : Ω), W' n ω ∂P = ∫ (ω : Ω), W n ω ∂P ∧ (MeasureTheory.MemLp (R 0) 2 P → MeasureTheory.MemLp (W n) 2 P ∧ MeasureTheory.MemLp (W' n) 2 P ∧ (s ≤ 2 / 3 → ProbabilityTheory.variance (W n) P - ProbabilityTheory.variance (W' n) P = s ^ 2 * ProbabilityTheory.variance (R 0) P / 2 * (∫ (ω : Ω), (1 + s * (R 0 ω - 1)) ^ 2 ∂P) ^ (n - 2)))",
+      "statement_sha256": "5d766a7f965884f278084224dee5daf44d7fc4dd8dc41a7077baf23706698c10"
+    },
+    {
+      "name": "AgeBasedAllocationDominatedRegularSaver.exchangeable_returns_replacements",
+      "statement": "∀ {Ω : Type u} [inst : MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure P] (n : ℕ), 3 ≤ n → ∀ (R : ℕ → Ω → ℝ), AgeBasedAllocationDominatedRegularSaver.ExchangeableReturns P n R → (AgeBasedAllocationDominatedRegularSaver.Feasible P n (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.shiftPolicy (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.glideShares n) (n - 2)) ∧ AgeBasedAllocationDominatedRegularSaver.Dominates P (AgeBasedAllocationDominatedRegularSaver.wealth (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.shiftPolicy (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.glideShares n) (n - 2)) n) (AgeBasedAllocationDominatedRegularSaver.wealth (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.ageRule (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.glideShares n)) n)) ∧ ∀ (s : ℝ), 0 < s → s < 1 → AgeBasedAllocationDominatedRegularSaver.Feasible P n (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.shiftPolicy (fun (x : ℕ) => 1) R (fun (x : ℕ) => s) 0) ∧ AgeBasedAllocationDominatedRegularSaver.Dominates P (AgeBasedAllocationDominatedRegularSaver.wealth (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.shiftPolicy (fun (x : ℕ) => 1) R (fun (x : ℕ) => s) 0) n) (AgeBasedAllocationDominatedRegularSaver.wealth (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.ageRule (fun (x : ℕ) => 1) R fun (x : ℕ) => s) n)",
+      "statement_sha256": "45c2d8ffd544bfeed0681e3a12881944b4f87e418f2ec9103e6fe1690b698c27"
+    },
+    {
+      "name": "AgeBasedAllocationDominatedRegularSaver.exists_active_shift",
+      "statement": "∀ {Ω : Type u} [inst : MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure P] (n : ℕ), 3 ≤ n → ∀ (c : ℕ → ℝ), (∀ i < n, 0 < c i) → ∀ (R : ℕ → Ω → ℝ), AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P n R → ∀ (z : ℕ → ℝ), (∀ i < n, 0 ≤ z i ∧ z i ≤ 1) → ¬((∀ i < n, z i = 0) ∨ (∀ i < n - 1, z i = 1) ∧ AgeBasedAllocationDominatedRegularSaver.cutoffShare P n c R ≤ z (n - 1)) → ∃ (i : ℕ), i + 1 < n ∧ 0 < P {ω : Ω | AgeBasedAllocationDominatedRegularSaver.shiftAmount c R z i ω ≠ 0}",
+      "statement_sha256": "819b0f8862ea1ac7e3bea0a086165d1d1658cc70a13e2adfb64c1632cf9f11a8",
+      "statement_typed": "∀ {Ω : Type u} [inst : MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure P] (n : ℕ), 3 ≤ n → ∀ (c : ℕ → ℝ), (∀ i < n, 0 < c i) → ∀ (R : ℕ → Ω → ℝ), AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P n R → ∀ (z : ℕ → ℝ), (∀ i < n, 0 ≤ z i ∧ z i ≤ 1) → ¬((∀ i < n, z i = 0) ∨ (∀ i < n - 1, z i = 1) ∧ AgeBasedAllocationDominatedRegularSaver.cutoffShare P n c R ≤ z (n - 1)) → ∃ (i : ℕ), i + 1 < n ∧ 0 < (P : Set Ω → ENNReal) {ω : Ω | AgeBasedAllocationDominatedRegularSaver.shiftAmount c R z i ω ≠ 0}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "AgeBasedAllocationDominatedRegularSaver.glide_path_replacement",
+      "statement": "∀ {Ω : Type u} [inst : MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure P] (n : ℕ),\n  3 ≤ n →\n    ∀ (R : ℕ → Ω → ℝ),\n      AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P n R →\n        have X := AgeBasedAllocationDominatedRegularSaver.ageRule (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.glideShares n);\n        have X' := AgeBasedAllocationDominatedRegularSaver.shiftPolicy (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.glideShares n) (n - 2);\n        have W := AgeBasedAllocationDominatedRegularSaver.wealth (fun (x : ℕ) => 1) R X;\n        have W' := AgeBasedAllocationDominatedRegularSaver.wealth (fun (x : ℕ) => 1) R X';\n        have B := AgeBasedAllocationDominatedRegularSaver.balance (fun (x : ℕ) => 1) R X;\n        (∀ᵐ (ω : Ω) ∂P, AgeBasedAllocationDominatedRegularSaver.shiftAmount (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.glideShares n) (n - 2) ω = W (n - 2) ω / (2 * ↑n)) ∧ (∀ j < n - 2, X' j = X j) ∧ (∀ᵐ (ω : Ω) ∂P, X' (n - 2) ω = 2 * B (n - 2) ω / ↑n - W (n - 2) ω / (2 * ↑n)) ∧ (∀ᵐ (ω : Ω) ∂P, X' (n - 1) ω = B (n - 1) ω / ↑n + W (n - 2) ω / (2 * ↑n)) ∧ AgeBasedAllocationDominatedRegularSaver.Feasible P n (fun (x : ℕ) => 1) R X' ∧ AgeBasedAllocationDominatedRegularSaver.Dominates P (W' n) (W n) ∧ ∫ (ω : Ω), W' n ω ∂P = ∫ (ω : Ω), W n ω ∂P ∧ (MeasureTheory.MemLp (R 0) 2 P → MeasureTheory.MemLp (W n) 2 P ∧ MeasureTheory.MemLp (W' n) 2 P ∧ ProbabilityTheory.variance (W n) P - ProbabilityTheory.variance (W' n) P = (ProbabilityTheory.variance (R 0) P * ∫ (ω : Ω), W (n - 2) ω ^ 2 ∂P) / (2 * ↑n ^ 2))",
+      "statement_sha256": "29c1578445083a11e0af38699e4a47b8a3e62f6c34fd363c9d0bd049c11f1ea7",
+      "statement_typed": "∀ {Ω : Type u} [inst : MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure P] (n : ℕ),\n  3 ≤ n →\n    ∀ (R : ℕ → Ω → ℝ),\n      AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P n R →\n        have X := AgeBasedAllocationDominatedRegularSaver.ageRule (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.glideShares n);\n        have X' := AgeBasedAllocationDominatedRegularSaver.shiftPolicy (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.glideShares n) (n - 2);\n        have W := AgeBasedAllocationDominatedRegularSaver.wealth (fun (x : ℕ) => 1) R X;\n        have W' := AgeBasedAllocationDominatedRegularSaver.wealth (fun (x : ℕ) => 1) R X';\n        have B := AgeBasedAllocationDominatedRegularSaver.balance (fun (x : ℕ) => 1) R X;\n        (∀ᵐ (ω : Ω) ∂P, AgeBasedAllocationDominatedRegularSaver.shiftAmount (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.glideShares n) (n - 2) ω = W (n - 2) ω / (2 * (↑n : ℝ))) ∧ (∀ j < n - 2, X' j = X j) ∧ (∀ᵐ (ω : Ω) ∂P, X' (n - 2) ω = 2 * B (n - 2) ω / (↑n : ℝ) - W (n - 2) ω / (2 * (↑n : ℝ))) ∧ (∀ᵐ (ω : Ω) ∂P, X' (n - 1) ω = B (n - 1) ω / (↑n : ℝ) + W (n - 2) ω / (2 * (↑n : ℝ))) ∧ AgeBasedAllocationDominatedRegularSaver.Feasible P n (fun (x : ℕ) => 1) R X' ∧ AgeBasedAllocationDominatedRegularSaver.Dominates P (W' n) (W n) ∧ ∫ (ω : Ω), W' n ω ∂P = ∫ (ω : Ω), W n ω ∂P ∧ (MeasureTheory.MemLp (R 0) 2 P → MeasureTheory.MemLp (W n) 2 P ∧ MeasureTheory.MemLp (W' n) 2 P ∧ ProbabilityTheory.variance (W n) P - ProbabilityTheory.variance (W' n) P = (ProbabilityTheory.variance (R 0) P * ∫ (ω : Ω), W (n - 2) ω ^ 2 ∂P) / (2 * (↑n : ℝ) ^ 2))"
+    },
+    {
+      "name": "AgeBasedAllocationDominatedRegularSaver.glide_path_variance_example",
+      "statement": "∀ {Ω : Type u} [inst : MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure P] (R : ℕ → Ω → ℝ), (∀ i < 3, Measurable (R i)) → ProbabilityTheory.iIndepFun (fun (i : Fin 3) => R ↑i) P → (∀ i < 3, P {ω : Ω | R i ω = 1 / 2} = 1 / 2 ∧ P {ω : Ω | R i ω = 2} = 1 / 2) → ProbabilityTheory.variance (AgeBasedAllocationDominatedRegularSaver.wealth (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.ageRule (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.glideShares 3)) 3) P - ProbabilityTheory.variance (AgeBasedAllocationDominatedRegularSaver.wealth (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.shiftPolicy (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.glideShares 3) 1) 3) P = 17 / 256",
+      "statement_sha256": "bf6cb78879dad9d68b3d3e93d41029ce80519a8ae85dda007d33a1c4dcba7e2a",
+      "statement_typed": "∀ {Ω : Type u} [inst : MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure P] (R : ℕ → Ω → ℝ), (∀ i < 3, Measurable (R i)) → ProbabilityTheory.iIndepFun (fun (i : Fin 3) => R (↑i : ℕ)) P → (∀ i < 3, (P : Set Ω → ENNReal) {ω : Ω | R i ω = 1 / 2} = 1 / 2 ∧ (P : Set Ω → ENNReal) {ω : Ω | R i ω = 2} = 1 / 2) → ProbabilityTheory.variance (AgeBasedAllocationDominatedRegularSaver.wealth (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.ageRule (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.glideShares 3)) 3) P - ProbabilityTheory.variance (AgeBasedAllocationDominatedRegularSaver.wealth (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.shiftPolicy (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.glideShares 3) 1) 3) P = 17 / 256"
+    },
+    {
+      "name": "AgeBasedAllocationDominatedRegularSaver.maxBalance_characterization",
+      "statement": "∀ {Ω : Type u} [inst : MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure P] (n : ℕ), 2 ≤ n → ∀ (c : ℕ → ℝ), (∀ i < n, 0 < c i) → ∀ (R : ℕ → Ω → ℝ), AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P n R → essSup (fun (ω : Ω) => ENNReal.ofReal (AgeBasedAllocationDominatedRegularSaver.balance c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R fun (x : ℕ) => 1) (n - 2) ω)) P = AgeBasedAllocationDominatedRegularSaver.maxBalance P n c R ∧ (∀ (X : ℕ → Ω → ℝ), AgeBasedAllocationDominatedRegularSaver.Feasible P n c R X → ∀ᵐ (ω : Ω) ∂P, ENNReal.ofReal (AgeBasedAllocationDominatedRegularSaver.balance c R X (n - 2) ω) ≤ AgeBasedAllocationDominatedRegularSaver.maxBalance P n c R) ∧ ((∀ i < n, c i = 1) → AgeBasedAllocationDominatedRegularSaver.maxBalance P n c R = ∑ j ∈ Finset.range (n - 1), AgeBasedAllocationDominatedRegularSaver.returnSup P R ^ j ∧ (AgeBasedAllocationDominatedRegularSaver.maxBalance P n c R ≠ ⊤ → AgeBasedAllocationDominatedRegularSaver.cutoffShare P n c R = (AgeBasedAllocationDominatedRegularSaver.maxBalance P n c R).toReal / ((AgeBasedAllocationDominatedRegularSaver.maxBalance P n c R).toReal + 1)))",
+      "statement_sha256": "906c03734d95faede739344ce29f2aeb8c40c7cbd250cad94003289e9e8578dc"
+    },
+    {
+      "name": "AgeBasedAllocationDominatedRegularSaver.three_dates_needed",
+      "statement": "∀ {Ω : Type u} [inst : MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure P] (R : ℕ → Ω → ℝ), AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P 2 R → (AgeBasedAllocationDominatedRegularSaver.glideShares 2 0 = 1 ∧ AgeBasedAllocationDominatedRegularSaver.glideShares 2 1 = 1 / 2) ∧ ¬AgeBasedAllocationDominatedRegularSaver.IsDominated P 2 (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.ageRule (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.glideShares 2)) ∧ ∃ (z : ℕ → ℝ), z 0 = 1 / 2 ∧ z 1 = 1 / 4 ∧ ¬AgeBasedAllocationDominatedRegularSaver.IsDominated P 2 (fun (x : ℕ) => 1) R (AgeBasedAllocationDominatedRegularSaver.ageRule (fun (x : ℕ) => 1) R z) ∧ ¬((∀ i < 2, z i = 0) ∨ (∀ i < 2 - 1, z i = 1) ∧ AgeBasedAllocationDominatedRegularSaver.cutoffShare P 2 (fun (x : ℕ) => 1) R ≤ z (2 - 1))",
+      "statement_sha256": "8ddf35b44edd9db1dde0d69694d4b773e2dc09e63367ae8157d94ef933a8e13f"
+    },
+    {
+      "name": "AgeBasedAllocationDominatedRegularSaver.two_date_classification",
+      "statement": "∀ {Ω : Type u} [inst : MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure P] (c : ℕ → ℝ), (∀ i < 2, 0 < c i) → ∀ (R : ℕ → Ω → ℝ), AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P 2 R → ∀ (z : ℕ → ℝ), (∀ i < 2, 0 ≤ z i ∧ z i ≤ 1) → (¬AgeBasedAllocationDominatedRegularSaver.IsDominated P 2 c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R z) ↔ z 1 * (c 0 + c 1) = z 0 * c 0 ∨ z 0 = 1 ∧ c 0 / (c 0 + c 1) ≤ z 1)",
+      "statement_sha256": "e7f1323fcc82aa1cd04db09035db360092c86c456beb3ac499037eba696d0b86"
+    },
+    {
+      "name": "AgeBasedAllocationDominatedRegularSaver.two_date_shift_dominates",
+      "statement": "∀ {Ω : Type u} [inst : MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure P] (n : ℕ) (c : ℕ → ℝ), (∀ i < n, 0 < c i) → ∀ (R : ℕ → Ω → ℝ), AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P n R → ∀ (z : ℕ → ℝ), (∀ i < n, 0 ≤ z i ∧ z i ≤ 1) → ∀ (i : ℕ), i + 1 < n → (∀ j < i, AgeBasedAllocationDominatedRegularSaver.shiftPolicy c R z i j = AgeBasedAllocationDominatedRegularSaver.ageRule c R z j) ∧ (∀ (ω : Ω), AgeBasedAllocationDominatedRegularSaver.shiftPolicy c R z i i ω = z i * AgeBasedAllocationDominatedRegularSaver.balance c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R z) i ω - AgeBasedAllocationDominatedRegularSaver.shiftAmount c R z i ω) ∧ (∀ (ω : Ω), AgeBasedAllocationDominatedRegularSaver.shiftPolicy c R z i (i + 1) ω = z (i + 1) * AgeBasedAllocationDominatedRegularSaver.balance c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R z) (i + 1) ω + AgeBasedAllocationDominatedRegularSaver.shiftAmount c R z i ω) ∧ (∀ (j : ℕ), i + 2 ≤ j → ∀ (ω : Ω), AgeBasedAllocationDominatedRegularSaver.shiftPolicy c R z i j ω = z j * AgeBasedAllocationDominatedRegularSaver.balance c R (AgeBasedAllocationDominatedRegularSaver.shiftPolicy c R z i) j ω) ∧ AgeBasedAllocationDominatedRegularSaver.Feasible P n c R (AgeBasedAllocationDominatedRegularSaver.shiftPolicy c R z i) ∧ (0 < P {ω : Ω | AgeBasedAllocationDominatedRegularSaver.shiftAmount c R z i ω ≠ 0} → AgeBasedAllocationDominatedRegularSaver.Dominates P (AgeBasedAllocationDominatedRegularSaver.wealth c R (AgeBasedAllocationDominatedRegularSaver.shiftPolicy c R z i) n) (AgeBasedAllocationDominatedRegularSaver.wealth c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R z) n))",
+      "statement_sha256": "53ce9fc350a52e3cee07b3bd954cd1d47dedac3b4d8031d5eeaee35ed64b0718",
+      "statement_typed": "∀ {Ω : Type u} [inst : MeasurableSpace Ω] (P : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure P] (n : ℕ) (c : ℕ → ℝ), (∀ i < n, 0 < c i) → ∀ (R : ℕ → Ω → ℝ), AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P n R → ∀ (z : ℕ → ℝ), (∀ i < n, 0 ≤ z i ∧ z i ≤ 1) → ∀ (i : ℕ), i + 1 < n → (∀ j < i, AgeBasedAllocationDominatedRegularSaver.shiftPolicy c R z i j = AgeBasedAllocationDominatedRegularSaver.ageRule c R z j) ∧ (∀ (ω : Ω), AgeBasedAllocationDominatedRegularSaver.shiftPolicy c R z i i ω = z i * AgeBasedAllocationDominatedRegularSaver.balance c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R z) i ω - AgeBasedAllocationDominatedRegularSaver.shiftAmount c R z i ω) ∧ (∀ (ω : Ω), AgeBasedAllocationDominatedRegularSaver.shiftPolicy c R z i (i + 1) ω = z (i + 1) * AgeBasedAllocationDominatedRegularSaver.balance c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R z) (i + 1) ω + AgeBasedAllocationDominatedRegularSaver.shiftAmount c R z i ω) ∧ (∀ (j : ℕ), i + 2 ≤ j → ∀ (ω : Ω), AgeBasedAllocationDominatedRegularSaver.shiftPolicy c R z i j ω = z j * AgeBasedAllocationDominatedRegularSaver.balance c R (AgeBasedAllocationDominatedRegularSaver.shiftPolicy c R z i) j ω) ∧ AgeBasedAllocationDominatedRegularSaver.Feasible P n c R (AgeBasedAllocationDominatedRegularSaver.shiftPolicy c R z i) ∧ (0 < (P : Set Ω → ENNReal) {ω : Ω | AgeBasedAllocationDominatedRegularSaver.shiftAmount c R z i ω ≠ 0} → AgeBasedAllocationDominatedRegularSaver.Dominates P (AgeBasedAllocationDominatedRegularSaver.wealth c R (AgeBasedAllocationDominatedRegularSaver.shiftPolicy c R z i) n) (AgeBasedAllocationDominatedRegularSaver.wealth c R (AgeBasedAllocationDominatedRegularSaver.ageRule c R z) n))"
+    }
+  ]
+}

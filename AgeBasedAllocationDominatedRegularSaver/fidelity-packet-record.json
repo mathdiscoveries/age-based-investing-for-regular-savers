@@ -1,0 +1,231 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "011b2336333e049768cd72d1fe98fe7f8373d65f8cf2cc944035bcd73cd2983b",
+    "lake-manifest.json": "515d13e8582296701b72fdf3cff11c71e48790d7053780499680a07dae863e93",
+    "lakefile.toml": "e4487d34a7bb4782fbbf245cf5862cae113fb7bc1c98d061d7129fc6c06e71dd",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "ce0b07e690963019f2e86da6b8d305e30593a4bec4a5519e972ae0937645a894",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.mk",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.rec",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.Dominates",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.age_rule_classification",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.constant_share_replacement",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.constant_share_replacement",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.constant_share_replacement",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.cutoffShare",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.cutoffShare",
+        "details": [
+          "ENNReal.toReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.cutoffShare",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.exchangeable_returns_replacements",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.exists_active_shift",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.glideShares",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.glide_path_replacement",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.glide_path_replacement",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.glide_path_replacement",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.glide_path_variance_example",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at ENNReal",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.maxBalance",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.maxBalance_characterization",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.maxBalance_characterization",
+        "details": [
+          "ENNReal.toReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.maxBalance_characterization",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.shiftAmount",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.three_dates_needed",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.three_dates_needed",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AgeBasedAllocationDominatedRegularSaver.two_date_classification",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      }
+    ],
+    "nonvacuity": {
+      "AgeBasedAllocationDominatedRegularSaver.ageRule_characterization": "∃ (Ω : Type u) (inst : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω) (n : ℕ) (c : ℕ → ℝ) (_ : ∀ i < n, 0 < c i) (R : ℕ → Ω → ℝ) (_ : ∀ i < n, ∀ᵐ (ω : Ω) ∂P, 0 < R i ω) (z : ℕ → ℝ) (_ : ∀ i < n, 0 ≤ z i ∧ z i ≤ 1), True",
+      "AgeBasedAllocationDominatedRegularSaver.age_rule_classification": "∃ (Ω : Type u) (inst : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω) (_ : MeasureTheory.IsProbabilityMeasure P) (n : ℕ) (_ : 3 ≤ n) (c : ℕ → ℝ) (_ : ∀ i < n, 0 < c i) (R : ℕ → Ω → ℝ) (_ : AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P n R), True",
+      "AgeBasedAllocationDominatedRegularSaver.constant_share_replacement": "∃ (Ω : Type u) (inst : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω) (_ : MeasureTheory.IsProbabilityMeasure P) (n : ℕ) (_ : 3 ≤ n) (R : ℕ → Ω → ℝ) (_ : AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P n R) (s : ℝ) (_ : 0 < s) (_ : s < 1), True",
+      "AgeBasedAllocationDominatedRegularSaver.exchangeable_returns_replacements": "∃ (Ω : Type u) (inst : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω) (_ : MeasureTheory.IsProbabilityMeasure P) (n : ℕ) (_ : 3 ≤ n) (R : ℕ → Ω → ℝ) (_ : AgeBasedAllocationDominatedRegularSaver.ExchangeableReturns P n R), True",
+      "AgeBasedAllocationDominatedRegularSaver.exists_active_shift": "∃ (Ω : Type u) (inst : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω) (_ : MeasureTheory.IsProbabilityMeasure P) (n : ℕ) (_ : 3 ≤ n) (c : ℕ → ℝ) (_ : ∀ i < n, 0 < c i) (R : ℕ → Ω → ℝ) (_ : AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P n R) (z : ℕ → ℝ) (_ : ∀ i < n, 0 ≤ z i ∧ z i ≤ 1) (_ : ¬((∀ i < n, z i = 0) ∨ (∀ i < n - 1, z i = 1) ∧ AgeBasedAllocationDominatedRegularSaver.cutoffShare P n c R ≤ z (n - 1))), True",
+      "AgeBasedAllocationDominatedRegularSaver.glide_path_replacement": "∃ (Ω : Type u) (inst : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω) (_ : MeasureTheory.IsProbabilityMeasure P) (n : ℕ) (_ : 3 ≤ n) (R : ℕ → Ω → ℝ) (_ : AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P n R), True",
+      "AgeBasedAllocationDominatedRegularSaver.glide_path_variance_example": "∃ (Ω : Type u) (inst : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω) (_ : MeasureTheory.IsProbabilityMeasure P) (R : ℕ → Ω → ℝ) (_ : ∀ i < 3, Measurable (R i)) (_ : ProbabilityTheory.iIndepFun (fun (i : Fin 3) => R ↑i) P) (_ : ∀ i < 3, P {ω : Ω | R i ω = 1 / 2} = 1 / 2 ∧ P {ω : Ω | R i ω = 2} = 1 / 2), True",
+      "AgeBasedAllocationDominatedRegularSaver.maxBalance_characterization": "∃ (Ω : Type u) (inst : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω) (_ : MeasureTheory.IsProbabilityMeasure P) (n : ℕ) (_ : 2 ≤ n) (c : ℕ → ℝ) (_ : ∀ i < n, 0 < c i) (R : ℕ → Ω → ℝ) (_ : AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P n R), True",
+      "AgeBasedAllocationDominatedRegularSaver.three_dates_needed": "∃ (Ω : Type u) (inst : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω) (_ : MeasureTheory.IsProbabilityMeasure P) (R : ℕ → Ω → ℝ) (_ : AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P 2 R), True",
+      "AgeBasedAllocationDominatedRegularSaver.two_date_classification": "∃ (Ω : Type u) (inst : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω) (_ : MeasureTheory.IsProbabilityMeasure P) (c : ℕ → ℝ) (_ : ∀ i < 2, 0 < c i) (R : ℕ → Ω → ℝ) (_ : AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P 2 R) (z : ℕ → ℝ) (_ : ∀ i < 2, 0 ≤ z i ∧ z i ≤ 1), True",
+      "AgeBasedAllocationDominatedRegularSaver.two_date_shift_dominates": "∃ (Ω : Type u) (inst : MeasurableSpace Ω) (P : MeasureTheory.Measure Ω) (_ : MeasureTheory.IsProbabilityMeasure P) (n : ℕ) (c : ℕ → ℝ) (_ : ∀ i < n, 0 < c i) (R : ℕ → Ω → ℝ) (_ : AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns P n R) (z : ℕ → ℝ) (_ : ∀ i < n, 0 ≤ z i ∧ z i ≤ 1) (i : ℕ) (_ : i + 1 < n), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "AgeBasedAllocationDominatedRegularSaver.ageRule_characterization": "eebd5e031db688224187141e16b252371faa34b552abc157dd7f4f0899b4c721",
+      "AgeBasedAllocationDominatedRegularSaver.age_rule_classification": "1db4493363073ff56df2b0606e104eacc28ca90de5927309500ca715984b6fab",
+      "AgeBasedAllocationDominatedRegularSaver.constant_share_replacement": "5d766a7f965884f278084224dee5daf44d7fc4dd8dc41a7077baf23706698c10",
+      "AgeBasedAllocationDominatedRegularSaver.exchangeable_returns_replacements": "45c2d8ffd544bfeed0681e3a12881944b4f87e418f2ec9103e6fe1690b698c27",
+      "AgeBasedAllocationDominatedRegularSaver.exists_active_shift": "819b0f8862ea1ac7e3bea0a086165d1d1658cc70a13e2adfb64c1632cf9f11a8",
+      "AgeBasedAllocationDominatedRegularSaver.glide_path_replacement": "29c1578445083a11e0af38699e4a47b8a3e62f6c34fd363c9d0bd049c11f1ea7",
+      "AgeBasedAllocationDominatedRegularSaver.glide_path_variance_example": "bf6cb78879dad9d68b3d3e93d41029ce80519a8ae85dda007d33a1c4dcba7e2a",
+      "AgeBasedAllocationDominatedRegularSaver.maxBalance_characterization": "906c03734d95faede739344ce29f2aeb8c40c7cbd250cad94003289e9e8578dc",
+      "AgeBasedAllocationDominatedRegularSaver.three_dates_needed": "8ddf35b44edd9db1dde0d69694d4b773e2dc09e63367ae8157d94ef933a8e13f",
+      "AgeBasedAllocationDominatedRegularSaver.two_date_classification": "e7f1323fcc82aa1cd04db09035db360092c86c456beb3ac499037eba696d0b86",
+      "AgeBasedAllocationDominatedRegularSaver.two_date_shift_dominates": "53ce9fc350a52e3cee07b3bd954cd1d47dedac3b4d8031d5eeaee35ed64b0718"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "AgeBasedAllocationDominatedRegularSaver"
+}

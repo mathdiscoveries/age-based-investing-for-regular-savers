@@ -1,0 +1,550 @@
+{
+  "schema_version": 2,
+  "discipline": "econ-finance",
+  "sources_sha256": "fb6ec36dd01a24b5cfdcb214f7641a53fb30dc253c7ab67f863952716b2e279c",
+  "scope": {
+    "axiom_reports": 250,
+    "specification_definitions": 18,
+    "compared_theorems": 11,
+    "supporting": 221,
+    "note": "Verify.lean queries 11 compared theorems, 18 specification definitions including two structures, and 221 supporting declarations comprising 213 other theorems and eight additional definitions. Generated constructors and recursors lack standalone #print axioms queries. The comparator separately reports 24 definition comparisons."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "claim_id": "C1",
+      "is_main": true,
+      "informal_statement": "\"A saver adds money at each of n ≥ 3 dates\nand splits the balance between cash and a stock with independent, identically distributed returns.\nAn age-based rule fixes the stock share by date alone. One balance-dependent policy is better for\nevery strictly risk-averse saver, unless the rule is all cash, or all stock until the last date with\na final share at or above an exact cutoff. So linear glide paths and constant mixes are always\nbeaten.\" With Theorem 1: \"Let n ≥ 3. An age-based rule is undominated if and only if one of the\nfollowing holds: 1. z_1 = … = z_n = 0; or 2. z_1 = … = z_{n−1} = 1 and z_n ≥ b/(b + c_n).\"",
+      "lean_theorem": "AgeBasedAllocationDominatedRegularSaver.age_rule_classification",
+      "lean_statement_sha256": "1db4493363073ff56df2b0606e104eacc28ca90de5927309500ca715984b6fab",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AgeBasedAllocationDominatedRegularSaver.Sanity.age_rule_classification_witness",
+      "justification": "The equivalence includes equality at the cutoff for every positive deposit schedule. The other conjuncts cover the specified glide path and all interior constants. C4 and C5 exhibit a single history-dependent shift for each excluded rule."
+    },
+    {
+      "id": "C2",
+      "claim_id": "C2",
+      "is_main": false,
+      "informal_statement": "An age-based rule is a feasible policy\nX_i = z_i B_i with constants z_1,…,z_n in [0,1].",
+      "lean_theorem": "AgeBasedAllocationDominatedRegularSaver.ageRule_characterization",
+      "lean_statement_sha256": "eebd5e031db688224187141e16b252371faa34b552abc157dd7f4f0899b4c721",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AgeBasedAllocationDominatedRegularSaver.Sanity.ageRule_characterization_witness",
+      "justification": "The rule uses its own balance. Pointwise recursion yields uniqueness through the horizon and the measurable history representation with almost sure bounds under positive deposits and almost surely positive returns."
+    },
+    {
+      "id": "C3",
+      "claim_id": "C3",
+      "is_main": false,
+      "informal_statement": "For unit deposits b = 1 + u + … + u^{n−2} and the cutoff is b/(b+1). The\nnumber b is the essential supremum of B_{n−1} under the all-stock rule, and B_{n−1} ≤ b almost surely\nfor every feasible policy.",
+      "lean_theorem": "AgeBasedAllocationDominatedRegularSaver.maxBalance_characterization",
+      "lean_statement_sha256": "906c03734d95faede739344ce29f2aeb8c40c7cbd250cad94003289e9e8578dc",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AgeBasedAllocationDominatedRegularSaver.Sanity.maxBalance_characterization_witness",
+      "justification": "At Lean index n−2 the stock balance has essential supremum b and every feasible balance is bounded by it almost surely. Unit deposits give the geometric sum. The finite ratio is explicit and the infinite branch is 1 by definition."
+    },
+    {
+      "id": "C4",
+      "claim_id": "C4",
+      "is_main": false,
+      "informal_statement": "Then X′ is feasible. If P(e ≠ 0) > 0, then X′ dominates the\nrule z.",
+      "lean_theorem": "AgeBasedAllocationDominatedRegularSaver.two_date_shift_dominates",
+      "lean_statement_sha256": "53ce9fc350a52e3cee07b3bd954cd1d47dedac3b4d8031d5eeaee35ed64b0718",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AgeBasedAllocationDominatedRegularSaver.Sanity.two_date_shift_dominates_witness",
+      "justification": "For i+1 < n all four holding identities and feasibility hold. Only the utility comparison requires positive probability of a nonzero transfer."
+    },
+    {
+      "id": "C5",
+      "claim_id": "C5",
+      "is_main": false,
+      "informal_statement": "For n ≥ 3, every rule outside the list in Theorem 1\nhas some i with P(e ≠ 0) > 0.",
+      "lean_theorem": "AgeBasedAllocationDominatedRegularSaver.exists_active_shift",
+      "lean_statement_sha256": "819b0f8862ea1ac7e3bea0a086165d1d1658cc70a13e2adfb64c1632cf9f11a8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AgeBasedAllocationDominatedRegularSaver.Sanity.exists_active_shift_witness",
+      "justification": "The premise excludes the union of both listed cases. The selected adjacent pair has positive probability of a nonzero capped transfer."
+    },
+    {
+      "id": "C6",
+      "claim_id": "C6",
+      "is_main": false,
+      "informal_statement": "It is dominated. The policy of Theorem 2 with i = n − 1 has\ne = W_{n−2}/(2n): keep the rule through date n − 2, hold 2B_{n−1}/n − W_{n−2}/(2n) at date n − 1, and\nhold B_n/n + W_{n−2}/(2n) at date n, where all balances are those of the glide path. [Theorem context: Let n ≥ 3, let all deposits be 1 and let the returns be admissible. For the linear glide path and the last two dates, e = W_{n-2}/(2n) almost surely. The policy X' equals the glide path before date n - 1, and almost surely it holds 2 B_{n-1}/n - W_{n-2}/(2n) at date n - 1 and B_n/n + W_{n-2}/(2n) at date n, with the wealth and balances of the glide path. It is feasible, it dominates the glide path, and the mean of final wealth is unchanged. If E R^2 < ∞, both final wealths have finite variances and the variance falls by exactly Var(R) E[W_{n-2}^2]/(2n^2).]",
+      "lean_theorem": "AgeBasedAllocationDominatedRegularSaver.glide_path_replacement",
+      "lean_statement_sha256": "29c1578445083a11e0af38699e4a47b8a3e62f6c34fd363c9d0bd049c11f1ea7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AgeBasedAllocationDominatedRegularSaver.Sanity.glide_path_replacement_witness",
+      "justification": "At index n−2 the shift is original wealth after n−2 trades divided by 2n almost surely. Both new holdings use original balances. Earlier trades agree and the shift is feasible and dominates."
+    },
+    {
+      "id": "C7",
+      "claim_id": "C7",
+      "is_main": false,
+      "informal_statement": "It is dominated. The policy of Theorem 2 with i = 1 has e = −f,\nf = min(c/2, 1 − c): hold c + f at date 1, hold cB_2 − f at date 2 with B_2 the original balance,\nthen hold share c of the current balance. For every 0 < c < 1 this replacement preserves\nmean final wealth. If also c ≤ 2/3 and σ² = Var R < ∞, both final wealths have finite second\nmoments and the replacement lowers the variance of final wealth by exactly\n(c²σ²/2)(E[(1 + c(R − 1))²])^{n−2}.",
+      "lean_theorem": "AgeBasedAllocationDominatedRegularSaver.constant_share_replacement",
+      "lean_statement_sha256": "5d766a7f965884f278084224dee5daf44d7fc4dd8dc41a7077baf23706698c10",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AgeBasedAllocationDominatedRegularSaver.Sanity.constant_share_replacement_witness",
+      "justification": "The first two holdings use the capped amount, then the share uses the new balance. Mean equality holds for every interior share. Square integrability transfers for all such shares and the stated saving holds through 2/3 inclusive."
+    },
+    {
+      "id": "C8",
+      "claim_id": "C8",
+      "is_main": false,
+      "informal_statement": "The glide-path replacement preserves mean final wealth.\nIf σ² = Var R < ∞, both final wealths have finite second moments and the replacement lowers the\nvariance of final wealth by exactly σ² E[W_{n−2}²]/(2n²). [Theorem context: Let n ≥ 3, let all deposits be 1 and let the returns be admissible. For the linear glide path and the last two dates, e = W_{n-2}/(2n) almost surely. The policy X' equals the glide path before date n - 1, and almost surely it holds 2 B_{n-1}/n - W_{n-2}/(2n) at date n - 1 and B_n/n + W_{n-2}/(2n) at date n, with the wealth and balances of the glide path. It is feasible, it dominates the glide path, and the mean of final wealth is unchanged. If E R^2 < ∞, both final wealths have finite variances and the variance falls by exactly Var(R) E[W_{n-2}^2]/(2n^2).]",
+      "lean_theorem": "AgeBasedAllocationDominatedRegularSaver.glide_path_replacement",
+      "lean_statement_sha256": "29c1578445083a11e0af38699e4a47b8a3e62f6c34fd363c9d0bd049c11f1ea7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AgeBasedAllocationDominatedRegularSaver.Sanity.glide_path_replacement_witness",
+      "justification": "Mean equality precedes the second moment hypothesis. Under that hypothesis both wealths are in L² and the variance difference uses the second moment of original wealth after n−2 trades, divided by 2n² and multiplied by return variance."
+    },
+    {
+      "id": "C9",
+      "claim_id": "C9",
+      "is_main": false,
+      "informal_statement": "For n = 3 and R equal to 1/2 or 2 with probability 1/2 each, the\nglide-path saving is 17/256.",
+      "lean_theorem": "AgeBasedAllocationDominatedRegularSaver.glide_path_variance_example",
+      "lean_statement_sha256": "bf6cb78879dad9d68b3d3e93d41029ce80519a8ae85dda007d33a1c4dcba7e2a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AgeBasedAllocationDominatedRegularSaver.Sanity.glide_path_variance_example_witness",
+      "justification": "The two masses and joint independence are hypotheses for all three coordinates. The old variance minus the new variance is the rational number 17/256."
+    },
+    {
+      "id": "C10",
+      "claim_id": "C10",
+      "is_main": false,
+      "informal_statement": "For n = 2, an age-based rule is undominated if and only if\nz_2(c_1 + c_2) = z_1 c_1, or z_1 = 1 and z_2 ≥ c_1/(c_1 + c_2).",
+      "lean_theorem": "AgeBasedAllocationDominatedRegularSaver.two_date_classification",
+      "lean_statement_sha256": "e7f1323fcc82aa1cd04db09035db360092c86c456beb3ac499037eba696d0b86",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AgeBasedAllocationDominatedRegularSaver.Sanity.two_date_classification_witness",
+      "justification": "The two branches give the exact line and the inclusive threshold with first share one, for arbitrary positive deposits."
+    },
+    {
+      "id": "C11",
+      "claim_id": "C11",
+      "is_main": false,
+      "informal_statement": "With unit deposits the linear rule (1, 1/2) is\nundominated for n = 2, so the claim about the linear glide path needs n ≥ 3. The rule (1/2, 1/4) is\nundominated for n = 2 as well, and it is not on the list of Theorem 1, so the classification needs\nn ≥ 3.",
+      "lean_theorem": "AgeBasedAllocationDominatedRegularSaver.three_dates_needed",
+      "lean_statement_sha256": "8ddf35b44edd9db1dde0d69694d4b773e2dc09e63367ae8157d94ef933a8e13f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AgeBasedAllocationDominatedRegularSaver.Sanity.three_dates_needed_witness",
+      "justification": "Both two-date unit-deposit schedules are undominated. The second witness explicitly violates the extrapolated list and the first is identified with the glide path."
+    },
+    {
+      "id": "C12",
+      "claim_id": "C12",
+      "is_main": false,
+      "informal_statement": "Replace independence by exchangeability of the positive vector\n(R_1,…,R_n), and assume only E[R_1^n] < ∞ and P(R_1 ≠ R_2) > 0. For unit deposits and n ≥ 3, the\nlinear glide path and every constant share in (0,1) are still dominated, by the same policies as in\nthe Corollary.",
+      "lean_theorem": "AgeBasedAllocationDominatedRegularSaver.exchangeable_returns_replacements",
+      "lean_statement_sha256": "45c2d8ffd544bfeed0681e3a12881944b4f87e418f2ec9103e6fe1690b698c27",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AgeBasedAllocationDominatedRegularSaver.Sanity.exchangeable_returns_replacements_witness",
+      "justification": "Permutation invariance, positivity, finite nth moment and a positive chance of unequal first returns suffice. The same last-pair and first-pair policies are feasible and dominate without a premium or independence assumption."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.wealth",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work. Setting, recursion for W₀ and Wᵢ.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Starts at zero. Deposits arrive before trading. Cash earns one and stock dollars earn the excess return in the increment."
+    },
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.balance",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work. Setting, pre-trade balance Bᵢ.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Adds the current deposit once to the wealth after the previous trade. The policy argument determines which balance path is used."
+    },
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.Feasible",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work. Setting, definition of feasible policy.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "At every trading date a measurable function of the full earlier return vector represents the holding pointwise. Position bounds use its own balance almost surely. Empty history forces a constant first position."
+    },
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.extendedMean",
+      "discipline": "econ-finance",
+      "canonical_reference": "Gerald B. Folland, Real Analysis: Modern Techniques and Their Applications, 2nd ed., Wiley, Chapter 2, integration of real functions. Setting, expectations in the definition of dominance.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The two nonnegative integrals represent positive and negative parts. For the utilities used here the first is finite, so an infinite second part gives −∞ without ambiguity."
+    },
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.Dominates",
+      "discipline": "econ-finance",
+      "canonical_reference": "Moshe Shaked and J. George Shanthikumar, Stochastic Orders, Springer, §4.A, increasing concave order. Defined by this work for the additional strict test. Setting, the two expected utility inequalities.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The weak test includes −∞. Strict comparison applies to every strictly increasing strictly concave utility when both utilities of wealth are integrable. Only positive arguments matter almost surely."
+    },
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.IsDominated",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work. Setting, definition of a dominated policy.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "A single feasible competitor is chosen before both utility tests. Feasibility of each benchmark follows separately from the age rule characterization."
+    },
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns",
+      "discipline": "econ-finance",
+      "canonical_reference": "Rick Durrett, Probability: Theory and Examples, 5th ed., Cambridge University Press, §2.1, independence. Defined by this work for the joint market assumptions. Setting, stock return assumptions.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The joint family on the trading horizon is independent with common law. Positivity holds almost surely, the first return is integrable with mean above one, losses have positive probability and no constant equals it almost surely."
+    },
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.ExchangeableReturns",
+      "discipline": "econ-finance",
+      "canonical_reference": "Persi Diaconis and David Freedman, Finite Exchangeable Sequences, Annals of Probability 8 (1980), 745–764, finite exchangeability. Defined by this work for the moment and unequal-pair conditions. Proposition 4, return assumptions.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The joint law is unchanged by every permutation of the finite vector. Positivity makes integrability of the nth power the stated moment condition. A positive chance of unequal first returns permits ties elsewhere."
+    },
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.feedbackWealth",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work. Setting, wealth recursion applied to the holdings of Theorem 2.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Substitutes a holding function evaluated at the evolving balance into the same wealth recursion. The state argument allows history. Adaptedness is checked for the policies using it."
+    },
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.feedbackPolicy",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work. Theorem 2, holdings on the replacement path.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The holding function is evaluated on its own recursively generated balance. The identity wealth_feedbackPolicy links the two wealth recursions. Generic holding functions carry no automatic feasibility assertion."
+    },
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.ageRule",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work. Setting, definition of an age-based rule.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The holding function multiplies the current balance by a deterministic date share. Bounds on shares and feasibility on the trading horizon are supplied separately."
+    },
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.shiftGap",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work. Theorem 2, formula for k.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Both occurrences of the balance refer to the original rule at the first date of the pair. The next deposit enters before the second share is applied."
+    },
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.shiftAmount",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work. Theorem 2, formula for e.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Halves a nonnegative gap, including zero. For a negative gap the extra purchase is capped by the unused original balance."
+    },
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.shiftPolicy",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work. Theorem 2, four holding instructions.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "Subtracts and restores the same amount at consecutive dates using original balances. Earlier positions coincide and subsequent positions use the new balance. Information from earlier trades may be retained."
+    },
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.glideShares",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work. Theorem 1 and Corollary, linear glide path.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "At zero-based date j the real fraction (n−j)/n gives exactly the stated schedule from 1 through 1/n. Later values have no effect."
+    },
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.returnSup",
+      "discipline": "econ-finance",
+      "canonical_reference": "Gerald B. Folland, Real Analysis: Modern Techniques and Their Applications, 2nd ed., Wiley, §6.1, essential supremum. Setting, definition of u.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Uses the essential supremum of the first return. The nonnegative embedding preserves it by positivity and the common law justifies the coordinate choice. Infinity is allowed."
+    },
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.maxBalance",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work. Setting, sum defining b and its penultimate balance interpretation.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The sum stops before the last deposit and the last included power is zero even at infinite u. The stock supremum and the bound for arbitrary feasible policies are proved."
+    },
+    {
+      "decl": "AgeBasedAllocationDominatedRegularSaver.cutoffShare",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work. Setting, infinite-b convention and Theorem 1, final share threshold.",
+      "restrictions": [],
+      "stated_in": [
+        "definition",
+        "theorem"
+      ],
+      "fidelity": "exact",
+      "notes": "The infinite branch gives one. Otherwise the denominator includes the last positive deposit. Equality is admitted by the classification."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.mk",
+      "kind": "junk_value_api",
+      "justification": "The constructor takes Integrable (R 0) P explicitly before the mean inequality. The real integral represents a finite expectation."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.AdmissibleReturns.rec",
+      "kind": "junk_value_api",
+      "justification": "The eliminator retains the independent integrability field required by the constructor, so the mean premise cannot bypass it."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.Dominates",
+      "kind": "junk_value_api",
+      "justification": "Both real integrals in the strict test have explicit integrability premises. The weak test uses extendedMean."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.age_rule_classification",
+      "kind": "nat_truncating_sub",
+      "justification": "With n ≥ 3, n−1 gives both the correct prefix length and the final zero-based date."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.constant_share_replacement",
+      "kind": "division_operator",
+      "justification": "The cap, share bound and saving divide by the positive real constants 2 or 3."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.constant_share_replacement",
+      "kind": "junk_value_api",
+      "justification": "AdmissibleReturns.mean_shift uses integrable feasible wealths. Under MemLp 2 the affine growth factor is square integrable, as used in variance_shift."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.constant_share_replacement",
+      "kind": "nat_truncating_sub",
+      "justification": "The exponent n−2 counts the dates after the first pair and n ≥ 3. The cap uses signed real subtraction."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.cutoffShare",
+      "kind": "division_operator",
+      "justification": "In the finite branch b is nonnegative and the final deposit is strictly positive under the market assumptions. The sum is positive."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.cutoffShare",
+      "kind": "junk_value_api",
+      "justification": "The branch for infinite b returns 1 directly. Only a finite b is converted with toReal."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.cutoffShare",
+      "kind": "nat_truncating_sub",
+      "justification": "In the intended range n ≥ 2 the final deposit index n−1 is in range."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.exchangeable_returns_replacements",
+      "kind": "nat_truncating_sub",
+      "justification": "With n ≥ 3, n−2 is the first index of the final pair."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.exists_active_shift",
+      "kind": "nat_truncating_sub",
+      "justification": "The exclusion test uses the final date n−1 and the preceding prefix, with n ≥ 3."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.extendedMean",
+      "kind": "nat_truncating_sub",
+      "justification": "Subtraction takes place in EReal. The positive part is finite by lintegral_utility_ne_top and the negative part can give a mean of −∞."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.feedbackWealth",
+      "kind": "nat_truncating_sub",
+      "justification": "The excess return R i ω − 1 is real. Losses reduce wealth."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.glideShares",
+      "kind": "division_operator",
+      "justification": "Every stated use has a positive horizon, including the two-date example. The real denominator n cannot vanish."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.glideShares",
+      "kind": "nat_truncating_sub",
+      "justification": "Both natural indices are cast to real numbers before the difference is taken."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.glide_path_replacement",
+      "kind": "division_operator",
+      "justification": "The horizon is at least three, so the real denominators n, 2n and 2n² are positive."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.glide_path_replacement",
+      "kind": "junk_value_api",
+      "justification": "AdmissibleReturns.mean_shift has integrable wealths. Under the second moment hypothesis memLp_wealth also applies at n−2, justifying the integral of earlier wealth squared."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.glide_path_replacement",
+      "kind": "nat_truncating_sub",
+      "justification": "The assumption n ≥ 3 protects both final indices and the earlier wealth index n−2. Holdings and variance differences are real."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.glide_path_variance_example",
+      "kind": "division_operator",
+      "justification": "The half-masses use a finite nonzero denominator 2 in the extended nonnegative reals. The real support and saving use 2 and 256."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.glide_path_variance_example",
+      "kind": "nat_truncating_sub",
+      "justification": "The difference between the old and new variances is real and signed."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.maxBalance",
+      "kind": "nat_truncating_sub",
+      "justification": "For n ≥ 2 and j < n−1 one has j ≤ n−2. The final exponent n−2−j equals zero intentionally."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.maxBalance_characterization",
+      "kind": "division_operator",
+      "justification": "The denominator for unit deposits is finite b converted to a nonnegative real plus 1."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.maxBalance_characterization",
+      "kind": "junk_value_api",
+      "justification": "The unit-deposit ratio requires maxBalance ≠ ⊤ before conversion. Both balance comparisons remain in the extended nonnegative reals."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.maxBalance_characterization",
+      "kind": "nat_truncating_sub",
+      "justification": "The premise n ≥ 2 makes n−2 the penultimate date and n−1 the exact length of the unit sum."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.shiftAmount",
+      "kind": "division_operator",
+      "justification": "Both branches halve a real amount using the fixed positive divisor 2."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.shiftAmount",
+      "kind": "nat_truncating_sub",
+      "justification": "The gap, its negation and the cash fraction 1−z are real. Negative transfers are retained."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.shiftGap",
+      "kind": "nat_truncating_sub",
+      "justification": "This difference is between real dollar amounts and remains negative when the second term exceeds the first."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.shiftPolicy",
+      "kind": "nat_truncating_sub",
+      "justification": "The transfer is subtracted in the reals. Its feasibility follows from shift_bounds."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.three_dates_needed",
+      "kind": "division_operator",
+      "justification": "The fractions in the two schedules divide by 2 or 4 in the reals."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.three_dates_needed",
+      "kind": "nat_truncating_sub",
+      "justification": "Both instances of 2−1 give 1, the prefix length and second date in zero-based notation."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.two_date_classification",
+      "kind": "division_operator",
+      "justification": "The threshold divides by the sum of two strictly positive deposits."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.two_date_shift_dominates",
+      "kind": "nat_truncating_sub",
+      "justification": "The dollar difference uses real subtraction. The consecutive dates are protected by i+1 < n."
+    },
+    {
+      "declaration": "AgeBasedAllocationDominatedRegularSaver.wealth",
+      "kind": "nat_truncating_sub",
+      "justification": "The signed excess return is a real difference, so a return below one records a loss."
+    }
+  ],
+  "verdict": "PASS",
+  "blocking_reds": 0
+}

@@ -1,0 +1,129 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Exact classification of undominated age-based stock allocations for a regular saver: Lean 4 formalization",
+  "description": "Unconditional Lean 4 proofs of 11 of 11 compared theorems (0 sorry in the proved library and solution, 0 native_decide). A saver makes n positive deposits and splits each balance between cash (gross return 1) and a stock with independent copies of a nonconstant return R > 0, 1 < E[R] < ∞, P(R < 1) > 0, without borrowing or short sales. An age-based rule fixes the stock share by date. For n ≥ 3 no feasible history-dependent policy is better for every risk-averse saver exactly when the rule is all cash, or all stock before the last date with last share ≥ b/(b + c_n), where b is the essential supremum of the second-to-last all-stock balance (cutoff 1 if b = ∞). Every other rule, including the linear glide path and every constant share in (0, 1), is dominated by an explicit policy shifting dollars between consecutive dates. Also proved: the case n = 2 and, for unit deposits and n ≥ 3, variance savings and exchangeable returns. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/age-based-investing-for-regular-savers",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "mathematical finance",
+    "stochastic dominance",
+    "portfolio choice"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25662751",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/age-based-investing-for-regular-savers",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.jbankfin.2020.105995",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://joim.com/article/exponential-glide-paths/",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.frl.2024.105207",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-3-031-69758-6_6",
+      "relation": "references",
+      "resource_type": "publication-section"
+    },
+    {
+      "identifier": "https://doi.org/10.1023/A:1007725428360",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.2307/2330516",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.22004/ag.econ.13547",
+      "relation": "references",
+      "resource_type": "publication-workingpaper"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1705.00543",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1080/1350486X.2019.1584534",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1093/rfs/1.1.67",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/S0165-1889(99)00095-0",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/0165-1889(92)90044-F",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1006/jeth.1997.2285",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.ejor.2019.12.032",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1142/S0219024912500136",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.3917/fina.352.0005",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1080/03461238.2014.954606",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.ejor.2025.05.014",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-0-387-34675-5",
+      "relation": "references",
+      "resource_type": "publication-book"
+    }
+  ],
+  "notes": "Written by AI systems. The human author curates the release and has not refereed the proof. No human mathematician has yet refereed the proof."
+}
