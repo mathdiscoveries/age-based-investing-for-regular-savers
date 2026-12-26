@@ -1,0 +1,28 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "same mean",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "swap identity",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "saving": {
+      "auxiliary": false,
+      "key": "saving",
+      "note": "",
+      "ratio": null,
+      "raw": "17/256",
+      "tex": "17/256",
+      "word": null
+    }
+  }
+}
