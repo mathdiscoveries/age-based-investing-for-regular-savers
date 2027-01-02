@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Exact classification of undominated age-based stock allocations for a regular saver"
+  name: "Age-based investing for regular savers"
   description: "Unconditional Lean 4 proofs of 11 of 11 compared theorems (0 sorry in the proved library and solution, 0 native_decide). A saver makes n positive deposits and splits each balance between cash (gross return 1) and a stock with independent copies of a nonconstant return R > 0, 1 < E[R] < ∞, P(R < 1) > 0, without borrowing or short sales. An age-based rule fixes the stock share by date. For n ≥ 3 no feasible history-dependent policy is better for every risk-averse saver exactly when the rule is all cash, or all stock before the last date with last share ≥ b/(b + c_n), where b is the essential supremum of the second-to-last all-stock balance (cutoff 1 if b = ∞). Every other rule, including the linear glide path and every constant share in (0, 1), is dominated by an explicit policy shifting dollars between consecutive dates. Also proved: the case n = 2 and, for unit deposits and n ≥ 3, variance savings and exchangeable returns. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/age-based-investing-for-regular-savers"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["91G10", "60E15", "91B16"]
 
 sources:
-  - title: "Exact classification of undominated age-based stock allocations for a regular saver"
+  - title: "Age-based investing for regular savers"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25662751"
@@ -236,7 +236,7 @@ automation:
         hardware: "cloud build machine"
       prompting_notes: "The statements were written first and the proofs after them. Prompts and session logs are not in this archive."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "Dates are numbered from 0 to n - 1 in Lean and from 1 to n in the text. Positivity of the returns is asked almost surely, so the statements that use it hold almost surely. A utility on (0, ∞) is a real function whose values on (0, ∞) alone are used. An expectation that may be -∞ is the integral of the positive part minus the integral of the negative part, as an extended real number. Some proof steps differ from the written proof; sources/lean-proof.md lists them."

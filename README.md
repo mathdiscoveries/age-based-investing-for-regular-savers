@@ -1,4 +1,4 @@
-# Exact classification of undominated age-based stock allocations for a regular saver
+# Age-based investing for regular savers
 
 Lean 4 (`v4.35.0`) and Mathlib (`v4.35.0`) formalization. All 11 theorems compared in
 `comparator.json` are proved in the library `AgeBasedAllocationDominatedRegularSaver`, with
@@ -90,4 +90,4 @@ AI systems produced the statements, proofs and documentation. The human author c
 
 License: Apache-2.0.
 
-Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.
+Note: `READER_CHECKSUMS.json` lists shipped files whose bytes differ from the audited source file: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after an earlier audit, with its Lean code unchanged, also carries its digest at that audit. `per_file_sha256` in `receipt.json` lists only Lean files, as shipped; for the other files named in `READER_CHECKSUMS.json`, that list is the source. Where there is a folder `paper/`, its own `README.md` names the files there that are copies.

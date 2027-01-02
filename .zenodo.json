@@ -5,7 +5,7 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "Exact classification of undominated age-based stock allocations for a regular saver: Lean 4 formalization",
+  "title": "Age-based investing for regular savers",
   "description": "Unconditional Lean 4 proofs of 11 of 11 compared theorems (0 sorry in the proved library and solution, 0 native_decide). A saver makes n positive deposits and splits each balance between cash (gross return 1) and a stock with independent copies of a nonconstant return R > 0, 1 < E[R] < ∞, P(R < 1) > 0, without borrowing or short sales. An age-based rule fixes the stock share by date. For n ≥ 3 no feasible history-dependent policy is better for every risk-averse saver exactly when the rule is all cash, or all stock before the last date with last share ≥ b/(b + c_n), where b is the essential supremum of the second-to-last all-stock balance (cutoff 1 if b = ∞). Every other rule, including the linear glide path and every constant share in (0, 1), is dominated by an explicit policy shifting dollars between consecutive dates. Also proved: the case n = 2 and, for unit deposits and n ≥ 3, variance savings and exchangeable returns. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/age-based-investing-for-regular-savers",
   "upload_type": "software",
   "access_right": "open",

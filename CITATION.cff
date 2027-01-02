@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this Lean 4 formalization, please cite it as below."
-title: "Exact classification of undominated age-based stock allocations for a regular saver: Lean 4 formalization"
+title: "Age-based investing for regular savers: Lean 4 formalization"
 type: software
 authors:
   - family-names: Hughes

@@ -116,7 +116,7 @@ This completes Theorem 1. The two halves meet exactly: for i = n−1 the number 
 
 Both rules are dominated by Theorem 2, and the policy does not depend on U.
 
-*Variance.* Suppose |e| = |k|/2. Where k ≠ 0 we have t = 1, and where k = 0 we have t = 0 and W = W^τ. So W′ = (W + W^τ)/2 in both cases. The means agree. As W and W^τ have the same law, Var W − Var W′ = E[(W − W^τ)²]/4 = E[A²]E[k²]·2σ²/4 = σ²E[A²]E[k²]/2. For the glide path A = 1 and k = W_{n−2}/n. For the constant share with c ≤ 2/3 we have min(c/2,1−c) = c/2, k = −c and E[A²] = (E[G²])^{n−2}. In the example σ² = 9/16 and W_1 = R_1 with E[R²] = 17/8, so the saving is (9/16)(17/8)/18 = 17/256. ∎
+*Variance.* Suppose |e| = |k|/2. By the definition of e, e ≥ 0 if k ≥ 0 and e ≤ 0 if k < 0, so e = k/2. Where k ≠ 0 we have t = 1. Where k = 0 we have t = 0, and W = W^τ by the swap identity. So W′ = (W + W^τ)/2 in both cases. The means agree. As W and W^τ have the same law, Var W − Var W′ = E[(W − W^τ)²]/4 = E[A²]E[k²]·2σ²/4 = σ²E[A²]E[k²]/2. For the glide path A = 1 and k = W_{n−2}/n. For the constant share with c ≤ 2/3 we have min(c/2,1−c) = c/2, k = −c and E[A²] = (E[G²])^{n−2}. In the example σ² = 9/16 and W_1 = R_1 with E[R²] = 17/8, so the saving is (9/16)(17/8)/18 = 17/256. ∎
 
 ## 5. The case n = 2 (Theorem 3)
 
@@ -125,9 +125,11 @@ Both rules are dominated by Theorem 2, and the policy does not depend on U.
 *If.*
 - z_1 = z_2 = 0: Section 3a.
 - z_1 > 0 and k_1 = 0: then z_2 = z_1c_1/(c_1+c_2) ∈ (0,1). Choose γ with h_γ(z_2) = 0. We have B_2 = c_1G_1 + c_2 = (c_1+c_2)(1 + z_2(R_1−1)), so W ≥ (c_1+c_2)(1−z_2)² > 0. Also Λ_2 = B_2^{−γ}h_γ(z_2) = 0 and Λ_1 = (c_1+c_2)^{−γ}h_γ(z_2)E[G_2^{1−γ}] = 0. The Lemma applies.
-- z_1 = 1 and z_2 ≥ c_1/(c_1+c_2): Section 3b if z_2 = 1, Section 3d otherwise. ∎
+- z_1 = 1 and z_2 ≥ c_1/(c_1+c_2): Section 3b if z_2 = 1, Section 3d otherwise.
 
-*Why n ≥ 3 is needed.* Take unit deposits and n = 2, so b = 1 and the cutoff is 1/2. The linear rule (1, 1/2) satisfies z_2·2 = z_1, so it is undominated. The rule (1/2, 1/4) also satisfies z_2·2 = z_1, so it is undominated, but z_1 is neither 0 nor 1, so it is not on the list of Theorem 1.
+*Why n ≥ 3 is needed.* Take n = 2 and unit deposits, with any admissible return law. Then b = c_1u^0 = 1, so the list of Theorem 1, read for n = 2, consists of (0, 0) and the rules with z_1 = 1 and z_2 ≥ 1/2. By the characterization just proved, a rule with 2z_2 = z_1 is undominated.
+- The rule (1/2, 1/4) satisfies 2z_2 = z_1, so it is undominated. Its first share is neither 0 nor 1, so it is not on the list of Theorem 1. Hence the classification in Theorem 1 fails for n = 2.
+- The linear rule (1, 1/2) also satisfies 2z_2 = z_1, so it is undominated. Hence the claim that the linear glide path is dominated fails for n = 2. This rule is on the list of Theorem 1, so it is the rule (1/2, 1/4), and not this one, that shows the need for n ≥ 3 in the classification. ∎
 
 *The number b.* Under the all-stock rule the essential supremum of B_{n−1} is b, by the computation in Section 2. For any feasible policy, W_i = B_i + X_i(R_i − 1) ≤ B_i max(1, R_i) ≤ B_i u almost surely, because u ≥ E R > 1. Induction gives B_i ≤ Σ_{j≤i} c_j u^{i−j}, and i = n − 1 gives B_{n−1} ≤ b.
 

@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "AgeBasedAllocationDominatedRegularSaver/Verify.lean",
-  "declarations_verified": 250,
-  "axioms_stdout_sha256": "1e5e4ea05a76ac81dabdc5cccab8ca3275e773ec839a5f163530a89ecd436896",
+  "print_axioms_statements": 250,
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -481,6 +480,1291 @@
     },
     "errors": []
   },
+  "target": "AgeBasedAllocationDominatedRegularSaver",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "AgeBasedAllocationDominatedRegularSaver/Sanity.lean",
+  "source_files": 20,
+  "sources_sha256": "fb6ec36dd01a24b5cfdcb214f7641a53fb30dc253c7ab67f863952716b2e279c",
+  "per_file_sha256": {
+    "AgeBasedAllocationDominatedRegularSaver.lean": "ddceb30b647b61913226e5fed533a16d6d869fd8063a9f295bfeec07e4eb15a7",
+    "AgeBasedAllocationDominatedRegularSaver/ActiveShift.lean": "122dc240c93761bae6ee2b2d06efe380a3a2e18ebad29214456db461123a8264",
+    "AgeBasedAllocationDominatedRegularSaver/CashStock.lean": "ff86769e6a23b8380c216649e636deb45a18aee9eb391b9102bcf30b70370796",
+    "AgeBasedAllocationDominatedRegularSaver/Classification.lean": "3de07bd867e1721ca115888b8341d84c02c6fac3e1175433e4ecf32684a57c1b",
+    "AgeBasedAllocationDominatedRegularSaver/Corollaries.lean": "3ae1eb6c1411937b2beb57b55a87d81f76d84bb9c693aca7fdbd234ab1b57dcf",
+    "AgeBasedAllocationDominatedRegularSaver/Defs.lean": "e7109ddfd592657fd2599a9a2c9ede696ee368f42a2ffea236def332a354fb99",
+    "AgeBasedAllocationDominatedRegularSaver/Main.lean": "d7e89c576865f4d92b8831c50f0c3aef91abab6d06153b5df1cc662395f3c4ae",
+    "AgeBasedAllocationDominatedRegularSaver/Marginal.lean": "1ef4e80a4a6ec951a15d96611419c641e23da54e8b02bfc39c127912fd1e37c3",
+    "AgeBasedAllocationDominatedRegularSaver/MaxBalance.lean": "391246a5f0f55e4fa63852f003eb4cbe2e18d16b9e9883e23bd63ab8920a908a",
+    "AgeBasedAllocationDominatedRegularSaver/Paths.lean": "9caec01ee1e4dfe59cb9e050a6a8866e08926cb6a940919d9d7106c55130d501",
+    "AgeBasedAllocationDominatedRegularSaver/Policies.lean": "fa1abbc9829226d44f313c44dad3479d8c1664abca0f3cef61d4bbd2ebb3deb4",
+    "AgeBasedAllocationDominatedRegularSaver/Replacements.lean": "d5d7debfd865af26a7dfeaa3c11983f88eea81ea59e7d8a6c1fcdac14ff26905",
+    "AgeBasedAllocationDominatedRegularSaver/Returns.lean": "a3ed18cf6677f92897c71c8601b2b0916985b1eccac0d93b96e1b78a88b18432",
+    "AgeBasedAllocationDominatedRegularSaver/Sanity.lean": "cf9be0999b2fda603316cdae7fbc01aa2ebc2bb5797dfccfd19297dee03a6af8",
+    "AgeBasedAllocationDominatedRegularSaver/Shift.lean": "f7beaf0fefa3b01f31482494af821ecd0f6d3a5c77f3077b983524cc8cb8fd64",
+    "AgeBasedAllocationDominatedRegularSaver/TwoPoint.lean": "560b534143aa27be2ffca96ee28fe72b2a257fbaf5df628602af9ae96640bdfa",
+    "AgeBasedAllocationDominatedRegularSaver/Utility.lean": "53c5be3711c5e4feed6e56f023a95549c6e2a61ffa2ed4455fdaa512c67b78bc",
+    "AgeBasedAllocationDominatedRegularSaver/Variance.lean": "fe9bca29a549c9aece76a039369df22774826de8218ee699377798f29a063acb",
+    "AgeBasedAllocationDominatedRegularSaver/Verification.lean": "84f1daece76eb02ce5c9527c8d804dd14fe390eed9f47e49e4585bb361534eba",
+    "AgeBasedAllocationDominatedRegularSaver/Verify.lean": "bc58420ac4d082ef502370c7c3ab226e07075946bee8d4febaee78ff5097ebf1"
+  },
+  "inputs_sha256": {
+    "AgeBasedAllocationDominatedRegularSaver/Verify.lean": "bc58420ac4d082ef502370c7c3ab226e07075946bee8d4febaee78ff5097ebf1",
+    "AgeBasedAllocationDominatedRegularSaver.lean": "ddceb30b647b61913226e5fed533a16d6d869fd8063a9f295bfeec07e4eb15a7",
+    "AgeBasedAllocationDominatedRegularSaver/ActiveShift.lean": "122dc240c93761bae6ee2b2d06efe380a3a2e18ebad29214456db461123a8264",
+    "AgeBasedAllocationDominatedRegularSaver/CashStock.lean": "ff86769e6a23b8380c216649e636deb45a18aee9eb391b9102bcf30b70370796",
+    "AgeBasedAllocationDominatedRegularSaver/Classification.lean": "3de07bd867e1721ca115888b8341d84c02c6fac3e1175433e4ecf32684a57c1b",
+    "AgeBasedAllocationDominatedRegularSaver/Corollaries.lean": "3ae1eb6c1411937b2beb57b55a87d81f76d84bb9c693aca7fdbd234ab1b57dcf",
+    "AgeBasedAllocationDominatedRegularSaver/Defs.lean": "e7109ddfd592657fd2599a9a2c9ede696ee368f42a2ffea236def332a354fb99",
+    "AgeBasedAllocationDominatedRegularSaver/Main.lean": "d7e89c576865f4d92b8831c50f0c3aef91abab6d06153b5df1cc662395f3c4ae",
+    "AgeBasedAllocationDominatedRegularSaver/Marginal.lean": "1ef4e80a4a6ec951a15d96611419c641e23da54e8b02bfc39c127912fd1e37c3",
+    "AgeBasedAllocationDominatedRegularSaver/MaxBalance.lean": "391246a5f0f55e4fa63852f003eb4cbe2e18d16b9e9883e23bd63ab8920a908a",
+    "AgeBasedAllocationDominatedRegularSaver/Paths.lean": "9caec01ee1e4dfe59cb9e050a6a8866e08926cb6a940919d9d7106c55130d501",
+    "AgeBasedAllocationDominatedRegularSaver/Policies.lean": "fa1abbc9829226d44f313c44dad3479d8c1664abca0f3cef61d4bbd2ebb3deb4",
+    "AgeBasedAllocationDominatedRegularSaver/Replacements.lean": "d5d7debfd865af26a7dfeaa3c11983f88eea81ea59e7d8a6c1fcdac14ff26905",
+    "AgeBasedAllocationDominatedRegularSaver/Returns.lean": "a3ed18cf6677f92897c71c8601b2b0916985b1eccac0d93b96e1b78a88b18432",
+    "AgeBasedAllocationDominatedRegularSaver/Sanity.lean": "cf9be0999b2fda603316cdae7fbc01aa2ebc2bb5797dfccfd19297dee03a6af8",
+    "AgeBasedAllocationDominatedRegularSaver/Shift.lean": "f7beaf0fefa3b01f31482494af821ecd0f6d3a5c77f3077b983524cc8cb8fd64",
+    "AgeBasedAllocationDominatedRegularSaver/TwoPoint.lean": "560b534143aa27be2ffca96ee28fe72b2a257fbaf5df628602af9ae96640bdfa",
+    "AgeBasedAllocationDominatedRegularSaver/Utility.lean": "53c5be3711c5e4feed6e56f023a95549c6e2a61ffa2ed4455fdaa512c67b78bc",
+    "AgeBasedAllocationDominatedRegularSaver/Variance.lean": "fe9bca29a549c9aece76a039369df22774826de8218ee699377798f29a063acb",
+    "AgeBasedAllocationDominatedRegularSaver/Verification.lean": "84f1daece76eb02ce5c9527c8d804dd14fe390eed9f47e49e4585bb361534eba",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "515d13e8582296701b72fdf3cff11c71e48790d7053780499680a07dae863e93"
+  },
+  "per_file_code_signatures": {
+    "AgeBasedAllocationDominatedRegularSaver.lean": {
+      "code_sha256": "17e9a0eb33b0bfd8d552e8ad6086480dd26a20c243a84efbd4a459b154c96311",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/ActiveShift.lean": {
+      "code_sha256": "116f3beb106c22f3f5bd75a5de3c21c5d90bc96e7f60c5040a3f60980e687cd2",
+      "code_lines": 185,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/CashStock.lean": {
+      "code_sha256": "9211f370d51cfe56d77dab34852e280e5173cac0881a0cf2edb8b6372405a5ad",
+      "code_lines": 263,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "mod_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "mod_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/Classification.lean": {
+      "code_sha256": "a204fca877c7a38d42fbd71729699a45108d404aa24a82f9d1ed12d8c30cc8bb",
+      "code_lines": 224,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/Corollaries.lean": {
+      "code_sha256": "528a4c02efa2f162084661f52ec6a1f45add5c64df58c38526f5af277c90913e",
+      "code_lines": 127,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/Defs.lean": {
+      "code_sha256": "fa099217c89c0fce47664a1f872504bbc924f63ff81445bee7ce8aa690fbefc5",
+      "code_lines": 90,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "mod_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "mod_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "mod_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/Main.lean": {
+      "code_sha256": "d4056f0a03f1d9f5cd9baff2ee0c6010e865d71356a44d9213dcb745093004d5",
+      "code_lines": 198,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ],
+        [
+          178,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/Marginal.lean": {
+      "code_sha256": "c2399745126495d7b0f6fa98cb1b9f0b764a7c42752f91d31cd466369d96afaa",
+      "code_lines": 176,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "mod_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/MaxBalance.lean": {
+      "code_sha256": "c5fced8e4a72a8845767eed4781ebb4de97513582943454ef4eaa717c1d0059c",
+      "code_lines": 163,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/Paths.lean": {
+      "code_sha256": "a0f24dfa2d76fadf3d819b6ee33ef6a122a472af3d9acef7fd0f907e96678e15",
+      "code_lines": 139,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "mod_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "mod_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/Policies.lean": {
+      "code_sha256": "433ca5a0db64ba0234ed13395ab493b65ca877a8ea903ea72fba9c3ac0b6ebc8",
+      "code_lines": 235,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "mod_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "mod_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/Replacements.lean": {
+      "code_sha256": "b81f22de6d6ee777ad20c0beb364e4cc1123506ffa540bc38bb28133ba24583f",
+      "code_lines": 98,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/Returns.lean": {
+      "code_sha256": "b3473838e5db5828d644839b8fd6cdd1e37a23565df30ba1e13d4ae1dc46e6dc",
+      "code_lines": 219,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "mod_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "mod_doc"
+        ],
+        [
+          147,
+          false,
+          "decl_doc"
+        ],
+        [
+          166,
+          false,
+          "decl_doc"
+        ],
+        [
+          188,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/Sanity.lean": {
+      "code_sha256": "2121796d13ab2b5f8b6940852f25614fcc772bced848e1cd492d7bdc71156eed",
+      "code_lines": 389,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          181,
+          false,
+          "mod_doc"
+        ],
+        [
+          181,
+          false,
+          "decl_doc"
+        ],
+        [
+          184,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ],
+        [
+          190,
+          false,
+          "decl_doc"
+        ],
+        [
+          194,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          205,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          222,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          230,
+          false,
+          "decl_doc"
+        ],
+        [
+          237,
+          false,
+          "decl_doc"
+        ],
+        [
+          246,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          266,
+          false,
+          "decl_doc"
+        ],
+        [
+          276,
+          false,
+          "decl_doc"
+        ],
+        [
+          281,
+          false,
+          "decl_doc"
+        ],
+        [
+          286,
+          false,
+          "decl_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ],
+        [
+          299,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          305,
+          false,
+          "decl_doc"
+        ],
+        [
+          308,
+          false,
+          "decl_doc"
+        ],
+        [
+          312,
+          false,
+          "decl_doc"
+        ],
+        [
+          316,
+          false,
+          "decl_doc"
+        ],
+        [
+          318,
+          false,
+          "decl_doc"
+        ],
+        [
+          320,
+          false,
+          "decl_doc"
+        ],
+        [
+          323,
+          false,
+          "decl_doc"
+        ],
+        [
+          326,
+          false,
+          "decl_doc"
+        ],
+        [
+          330,
+          false,
+          "decl_doc"
+        ],
+        [
+          333,
+          false,
+          "decl_doc"
+        ],
+        [
+          336,
+          false,
+          "decl_doc"
+        ],
+        [
+          340,
+          false,
+          "decl_doc"
+        ],
+        [
+          344,
+          false,
+          "decl_doc"
+        ],
+        [
+          348,
+          false,
+          "decl_doc"
+        ],
+        [
+          352,
+          false,
+          "decl_doc"
+        ],
+        [
+          357,
+          false,
+          "decl_doc"
+        ],
+        [
+          361,
+          false,
+          "decl_doc"
+        ],
+        [
+          365,
+          false,
+          "decl_doc"
+        ],
+        [
+          369,
+          false,
+          "decl_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ],
+        [
+          377,
+          false,
+          "decl_doc"
+        ],
+        [
+          384,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/Shift.lean": {
+      "code_sha256": "04ad710e88dac005f6113a1939384e5bd48cba044c2523f7fe1807c8d0b93297",
+      "code_lines": 185,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/TwoPoint.lean": {
+      "code_sha256": "f67c0544859a5c78db1db12a2942af2e6970756a4be42acad24ac95f92059713",
+      "code_lines": 99,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/Utility.lean": {
+      "code_sha256": "32bd3a0b1d5598a07654964abaea1545672f9a5d28c26aa84b540f44f53c458c",
+      "code_lines": 163,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "mod_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "mod_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/Variance.lean": {
+      "code_sha256": "62d81393fbe2da44e6fbf7cbd641bfc78d4a4d0846f4dc5d3facc623ba6daba8",
+      "code_lines": 220,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/Verification.lean": {
+      "code_sha256": "9899eb14f1abdaa4bc70d640d6f037694365b95ddda599bd61af59fdfbee6a38",
+      "code_lines": 381,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "mod_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AgeBasedAllocationDominatedRegularSaver/Verify.lean": {
+      "code_sha256": "c729816b102568a73d7d9ae5b5295bcdce0886dc2450fb06c08304646e2fda72",
+      "code_lines": 252,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "515d13e8582296701b72fdf3cff11c71e48790d7053780499680a07dae863e93",
+    "lakefile.toml": "e4487d34a7bb4782fbbf245cf5862cae113fb7bc1c98d061d7129fc6c06e71dd"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.balance_holds",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.feedbackWealth_holds",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftPolicy_holds_third",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftPolicy_fails",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.wealth_holds",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.returnSup_fails",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.two_date_classification_witness",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.wealth_fails",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.extendedMean_holds",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.glideShares_fails",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftAmount_fails",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.three_dates_needed_witness",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.admissibleReturns_holds",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftAmount_holds_negative",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.feasible_fails_foresight",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.maxBalance_characterization_witness",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.cutoffShare_holds",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.maxBalance_holds",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.glide_path_replacement_witness",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.extendedMean_fails",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.dominates_holds",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.feasible_fails_borrowing",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftAmount_holds",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.returnSup_holds_top",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.admissibleReturns_fails",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.feedbackWealth_fails",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.ageRule_fails",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.isDominated_fails",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftGap_fails",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.exists_active_shift_witness",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.maxBalance_fails",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.constant_share_replacement_witness",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.isDominated_holds",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.exchangeableReturns_fails",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.ageRule_holds",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.age_rule_classification_witness",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.feedbackPolicy_holds",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.exists_two_point_returns",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.balance_fails",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.exchangeableReturns_holds",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftPolicy_holds_first",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.two_date_shift_dominates_witness",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.extendedMean_holds_bot",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.cutoffShare_fails",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.returnSup_holds",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.glide_path_variance_example_witness",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.ageRule_characterization_witness",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.dominates_fails",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.feasible_fails_short_sale",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.glideShares_holds",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftPolicy_holds_second",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftGap_holds",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.feedbackPolicy_fails",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.feasible_holds",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.cutoffShare_holds_top",
+      "AgeBasedAllocationDominatedRegularSaver.Sanity.exchangeable_returns_replacements_witness"
+    ],
+    "nonvacuous_witnesses": 11,
+    "positive_tests": 25,
+    "negative_tests": 20,
+    "errors": []
+  },
+  "declarations_verified": 250,
+  "axioms_stdout_sha256": "1e5e4ea05a76ac81dabdc5cccab8ca3275e773ec839a5f163530a89ecd436896",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -1990,1288 +3274,5 @@
         "AgeBasedAllocationDominatedRegularSaver.Sanity.wealth_fails"
       ]
     }
-  },
-  "target": "AgeBasedAllocationDominatedRegularSaver",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "AgeBasedAllocationDominatedRegularSaver/Sanity.lean",
-  "source_files": 20,
-  "sources_sha256": "fb6ec36dd01a24b5cfdcb214f7641a53fb30dc253c7ab67f863952716b2e279c",
-  "per_file_sha256": {
-    "AgeBasedAllocationDominatedRegularSaver.lean": "ddceb30b647b61913226e5fed533a16d6d869fd8063a9f295bfeec07e4eb15a7",
-    "AgeBasedAllocationDominatedRegularSaver/ActiveShift.lean": "122dc240c93761bae6ee2b2d06efe380a3a2e18ebad29214456db461123a8264",
-    "AgeBasedAllocationDominatedRegularSaver/CashStock.lean": "ff86769e6a23b8380c216649e636deb45a18aee9eb391b9102bcf30b70370796",
-    "AgeBasedAllocationDominatedRegularSaver/Classification.lean": "3de07bd867e1721ca115888b8341d84c02c6fac3e1175433e4ecf32684a57c1b",
-    "AgeBasedAllocationDominatedRegularSaver/Corollaries.lean": "3ae1eb6c1411937b2beb57b55a87d81f76d84bb9c693aca7fdbd234ab1b57dcf",
-    "AgeBasedAllocationDominatedRegularSaver/Defs.lean": "e7109ddfd592657fd2599a9a2c9ede696ee368f42a2ffea236def332a354fb99",
-    "AgeBasedAllocationDominatedRegularSaver/Main.lean": "d7e89c576865f4d92b8831c50f0c3aef91abab6d06153b5df1cc662395f3c4ae",
-    "AgeBasedAllocationDominatedRegularSaver/Marginal.lean": "1ef4e80a4a6ec951a15d96611419c641e23da54e8b02bfc39c127912fd1e37c3",
-    "AgeBasedAllocationDominatedRegularSaver/MaxBalance.lean": "391246a5f0f55e4fa63852f003eb4cbe2e18d16b9e9883e23bd63ab8920a908a",
-    "AgeBasedAllocationDominatedRegularSaver/Paths.lean": "9caec01ee1e4dfe59cb9e050a6a8866e08926cb6a940919d9d7106c55130d501",
-    "AgeBasedAllocationDominatedRegularSaver/Policies.lean": "fa1abbc9829226d44f313c44dad3479d8c1664abca0f3cef61d4bbd2ebb3deb4",
-    "AgeBasedAllocationDominatedRegularSaver/Replacements.lean": "d5d7debfd865af26a7dfeaa3c11983f88eea81ea59e7d8a6c1fcdac14ff26905",
-    "AgeBasedAllocationDominatedRegularSaver/Returns.lean": "a3ed18cf6677f92897c71c8601b2b0916985b1eccac0d93b96e1b78a88b18432",
-    "AgeBasedAllocationDominatedRegularSaver/Sanity.lean": "cf9be0999b2fda603316cdae7fbc01aa2ebc2bb5797dfccfd19297dee03a6af8",
-    "AgeBasedAllocationDominatedRegularSaver/Shift.lean": "f7beaf0fefa3b01f31482494af821ecd0f6d3a5c77f3077b983524cc8cb8fd64",
-    "AgeBasedAllocationDominatedRegularSaver/TwoPoint.lean": "560b534143aa27be2ffca96ee28fe72b2a257fbaf5df628602af9ae96640bdfa",
-    "AgeBasedAllocationDominatedRegularSaver/Utility.lean": "53c5be3711c5e4feed6e56f023a95549c6e2a61ffa2ed4455fdaa512c67b78bc",
-    "AgeBasedAllocationDominatedRegularSaver/Variance.lean": "fe9bca29a549c9aece76a039369df22774826de8218ee699377798f29a063acb",
-    "AgeBasedAllocationDominatedRegularSaver/Verification.lean": "84f1daece76eb02ce5c9527c8d804dd14fe390eed9f47e49e4585bb361534eba",
-    "AgeBasedAllocationDominatedRegularSaver/Verify.lean": "bc58420ac4d082ef502370c7c3ab226e07075946bee8d4febaee78ff5097ebf1"
-  },
-  "inputs_sha256": {
-    "AgeBasedAllocationDominatedRegularSaver/Verify.lean": "bc58420ac4d082ef502370c7c3ab226e07075946bee8d4febaee78ff5097ebf1",
-    "AgeBasedAllocationDominatedRegularSaver.lean": "ddceb30b647b61913226e5fed533a16d6d869fd8063a9f295bfeec07e4eb15a7",
-    "AgeBasedAllocationDominatedRegularSaver/ActiveShift.lean": "122dc240c93761bae6ee2b2d06efe380a3a2e18ebad29214456db461123a8264",
-    "AgeBasedAllocationDominatedRegularSaver/CashStock.lean": "ff86769e6a23b8380c216649e636deb45a18aee9eb391b9102bcf30b70370796",
-    "AgeBasedAllocationDominatedRegularSaver/Classification.lean": "3de07bd867e1721ca115888b8341d84c02c6fac3e1175433e4ecf32684a57c1b",
-    "AgeBasedAllocationDominatedRegularSaver/Corollaries.lean": "3ae1eb6c1411937b2beb57b55a87d81f76d84bb9c693aca7fdbd234ab1b57dcf",
-    "AgeBasedAllocationDominatedRegularSaver/Defs.lean": "e7109ddfd592657fd2599a9a2c9ede696ee368f42a2ffea236def332a354fb99",
-    "AgeBasedAllocationDominatedRegularSaver/Main.lean": "d7e89c576865f4d92b8831c50f0c3aef91abab6d06153b5df1cc662395f3c4ae",
-    "AgeBasedAllocationDominatedRegularSaver/Marginal.lean": "1ef4e80a4a6ec951a15d96611419c641e23da54e8b02bfc39c127912fd1e37c3",
-    "AgeBasedAllocationDominatedRegularSaver/MaxBalance.lean": "391246a5f0f55e4fa63852f003eb4cbe2e18d16b9e9883e23bd63ab8920a908a",
-    "AgeBasedAllocationDominatedRegularSaver/Paths.lean": "9caec01ee1e4dfe59cb9e050a6a8866e08926cb6a940919d9d7106c55130d501",
-    "AgeBasedAllocationDominatedRegularSaver/Policies.lean": "fa1abbc9829226d44f313c44dad3479d8c1664abca0f3cef61d4bbd2ebb3deb4",
-    "AgeBasedAllocationDominatedRegularSaver/Replacements.lean": "d5d7debfd865af26a7dfeaa3c11983f88eea81ea59e7d8a6c1fcdac14ff26905",
-    "AgeBasedAllocationDominatedRegularSaver/Returns.lean": "a3ed18cf6677f92897c71c8601b2b0916985b1eccac0d93b96e1b78a88b18432",
-    "AgeBasedAllocationDominatedRegularSaver/Sanity.lean": "cf9be0999b2fda603316cdae7fbc01aa2ebc2bb5797dfccfd19297dee03a6af8",
-    "AgeBasedAllocationDominatedRegularSaver/Shift.lean": "f7beaf0fefa3b01f31482494af821ecd0f6d3a5c77f3077b983524cc8cb8fd64",
-    "AgeBasedAllocationDominatedRegularSaver/TwoPoint.lean": "560b534143aa27be2ffca96ee28fe72b2a257fbaf5df628602af9ae96640bdfa",
-    "AgeBasedAllocationDominatedRegularSaver/Utility.lean": "53c5be3711c5e4feed6e56f023a95549c6e2a61ffa2ed4455fdaa512c67b78bc",
-    "AgeBasedAllocationDominatedRegularSaver/Variance.lean": "fe9bca29a549c9aece76a039369df22774826de8218ee699377798f29a063acb",
-    "AgeBasedAllocationDominatedRegularSaver/Verification.lean": "84f1daece76eb02ce5c9527c8d804dd14fe390eed9f47e49e4585bb361534eba",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "515d13e8582296701b72fdf3cff11c71e48790d7053780499680a07dae863e93"
-  },
-  "per_file_code_signatures": {
-    "AgeBasedAllocationDominatedRegularSaver.lean": {
-      "code_sha256": "17e9a0eb33b0bfd8d552e8ad6086480dd26a20c243a84efbd4a459b154c96311",
-      "code_lines": 3,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/ActiveShift.lean": {
-      "code_sha256": "116f3beb106c22f3f5bd75a5de3c21c5d90bc96e7f60c5040a3f60980e687cd2",
-      "code_lines": 185,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ],
-        [
-          71,
-          false,
-          "decl_doc"
-        ],
-        [
-          86,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/CashStock.lean": {
-      "code_sha256": "9211f370d51cfe56d77dab34852e280e5173cac0881a0cf2edb8b6372405a5ad",
-      "code_lines": 263,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "mod_doc"
-        ],
-        [
-          51,
-          false,
-          "decl_doc"
-        ],
-        [
-          128,
-          false,
-          "mod_doc"
-        ],
-        [
-          128,
-          false,
-          "decl_doc"
-        ],
-        [
-          141,
-          false,
-          "decl_doc"
-        ],
-        [
-          162,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/Classification.lean": {
-      "code_sha256": "a204fca877c7a38d42fbd71729699a45108d404aa24a82f9d1ed12d8c30cc8bb",
-      "code_lines": 224,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ],
-        [
-          106,
-          false,
-          "decl_doc"
-        ],
-        [
-          136,
-          false,
-          "decl_doc"
-        ],
-        [
-          149,
-          false,
-          "decl_doc"
-        ],
-        [
-          196,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/Corollaries.lean": {
-      "code_sha256": "528a4c02efa2f162084661f52ec6a1f45add5c64df58c38526f5af277c90913e",
-      "code_lines": 127,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          79,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/Defs.lean": {
-      "code_sha256": "fa099217c89c0fce47664a1f872504bbc924f63ff81445bee7ce8aa690fbefc5",
-      "code_lines": 90,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          14,
-          false,
-          "mod_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "mod_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          27,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "mod_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          46,
-          false,
-          "decl_doc"
-        ],
-        [
-          54,
-          false,
-          "mod_doc"
-        ],
-        [
-          54,
-          false,
-          "decl_doc"
-        ],
-        [
-          59,
-          false,
-          "decl_doc"
-        ],
-        [
-          62,
-          false,
-          "decl_doc"
-        ],
-        [
-          64,
-          false,
-          "decl_doc"
-        ],
-        [
-          67,
-          false,
-          "decl_doc"
-        ],
-        [
-          70,
-          false,
-          "decl_doc"
-        ],
-        [
-          77,
-          false,
-          "decl_doc"
-        ],
-        [
-          79,
-          false,
-          "mod_doc"
-        ],
-        [
-          79,
-          false,
-          "decl_doc"
-        ],
-        [
-          81,
-          false,
-          "decl_doc"
-        ],
-        [
-          85,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/Main.lean": {
-      "code_sha256": "d4056f0a03f1d9f5cd9baff2ee0c6010e865d71356a44d9213dcb745093004d5",
-      "code_lines": 198,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          28,
-          false,
-          "decl_doc"
-        ],
-        [
-          49,
-          false,
-          "decl_doc"
-        ],
-        [
-          66,
-          false,
-          "decl_doc"
-        ],
-        [
-          74,
-          false,
-          "decl_doc"
-        ],
-        [
-          95,
-          false,
-          "decl_doc"
-        ],
-        [
-          116,
-          false,
-          "decl_doc"
-        ],
-        [
-          146,
-          false,
-          "decl_doc"
-        ],
-        [
-          153,
-          false,
-          "decl_doc"
-        ],
-        [
-          178,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/Marginal.lean": {
-      "code_sha256": "c2399745126495d7b0f6fa98cb1b9f0b764a7c42752f91d31cd466369d96afaa",
-      "code_lines": 176,
-      "doc_slots": [
-        [
-          11,
-          false,
-          "mod_doc"
-        ],
-        [
-          15,
-          false,
-          "mod_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          28,
-          false,
-          "decl_doc"
-        ],
-        [
-          72,
-          false,
-          "mod_doc"
-        ],
-        [
-          72,
-          false,
-          "decl_doc"
-        ],
-        [
-          97,
-          false,
-          "decl_doc"
-        ],
-        [
-          109,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/MaxBalance.lean": {
-      "code_sha256": "c5fced8e4a72a8845767eed4781ebb4de97513582943454ef4eaa717c1d0059c",
-      "code_lines": 163,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          51,
-          false,
-          "decl_doc"
-        ],
-        [
-          75,
-          false,
-          "decl_doc"
-        ],
-        [
-          88,
-          false,
-          "decl_doc"
-        ],
-        [
-          126,
-          false,
-          "decl_doc"
-        ],
-        [
-          156,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/Paths.lean": {
-      "code_sha256": "a0f24dfa2d76fadf3d819b6ee33ef6a122a472af3d9acef7fd0f907e96678e15",
-      "code_lines": 139,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ],
-        [
-          62,
-          false,
-          "mod_doc"
-        ],
-        [
-          94,
-          false,
-          "decl_doc"
-        ],
-        [
-          110,
-          false,
-          "mod_doc"
-        ],
-        [
-          110,
-          false,
-          "decl_doc"
-        ],
-        [
-          120,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/Policies.lean": {
-      "code_sha256": "433ca5a0db64ba0234ed13395ab493b65ca877a8ea903ea72fba9c3ac0b6ebc8",
-      "code_lines": 235,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "decl_doc"
-        ],
-        [
-          58,
-          false,
-          "decl_doc"
-        ],
-        [
-          89,
-          false,
-          "mod_doc"
-        ],
-        [
-          89,
-          false,
-          "decl_doc"
-        ],
-        [
-          96,
-          false,
-          "decl_doc"
-        ],
-        [
-          122,
-          false,
-          "decl_doc"
-        ],
-        [
-          156,
-          false,
-          "mod_doc"
-        ],
-        [
-          169,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/Replacements.lean": {
-      "code_sha256": "b81f22de6d6ee777ad20c0beb364e4cc1123506ffa540bc38bb28133ba24583f",
-      "code_lines": 98,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          74,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/Returns.lean": {
-      "code_sha256": "b3473838e5db5828d644839b8fd6cdd1e37a23565df30ba1e13d4ae1dc46e6dc",
-      "code_lines": 219,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ],
-        [
-          53,
-          false,
-          "decl_doc"
-        ],
-        [
-          77,
-          false,
-          "mod_doc"
-        ],
-        [
-          77,
-          false,
-          "decl_doc"
-        ],
-        [
-          101,
-          false,
-          "decl_doc"
-        ],
-        [
-          132,
-          false,
-          "mod_doc"
-        ],
-        [
-          147,
-          false,
-          "decl_doc"
-        ],
-        [
-          166,
-          false,
-          "decl_doc"
-        ],
-        [
-          188,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/Sanity.lean": {
-      "code_sha256": "2121796d13ab2b5f8b6940852f25614fcc772bced848e1cd492d7bdc71156eed",
-      "code_lines": 389,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          181,
-          false,
-          "mod_doc"
-        ],
-        [
-          181,
-          false,
-          "decl_doc"
-        ],
-        [
-          184,
-          false,
-          "decl_doc"
-        ],
-        [
-          187,
-          false,
-          "decl_doc"
-        ],
-        [
-          190,
-          false,
-          "decl_doc"
-        ],
-        [
-          194,
-          false,
-          "decl_doc"
-        ],
-        [
-          199,
-          false,
-          "decl_doc"
-        ],
-        [
-          205,
-          false,
-          "decl_doc"
-        ],
-        [
-          211,
-          false,
-          "decl_doc"
-        ],
-        [
-          222,
-          false,
-          "decl_doc"
-        ],
-        [
-          227,
-          false,
-          "decl_doc"
-        ],
-        [
-          230,
-          false,
-          "decl_doc"
-        ],
-        [
-          237,
-          false,
-          "decl_doc"
-        ],
-        [
-          246,
-          false,
-          "decl_doc"
-        ],
-        [
-          251,
-          false,
-          "decl_doc"
-        ],
-        [
-          266,
-          false,
-          "decl_doc"
-        ],
-        [
-          276,
-          false,
-          "decl_doc"
-        ],
-        [
-          281,
-          false,
-          "decl_doc"
-        ],
-        [
-          286,
-          false,
-          "decl_doc"
-        ],
-        [
-          291,
-          false,
-          "decl_doc"
-        ],
-        [
-          296,
-          false,
-          "decl_doc"
-        ],
-        [
-          299,
-          false,
-          "decl_doc"
-        ],
-        [
-          302,
-          false,
-          "decl_doc"
-        ],
-        [
-          305,
-          false,
-          "decl_doc"
-        ],
-        [
-          308,
-          false,
-          "decl_doc"
-        ],
-        [
-          312,
-          false,
-          "decl_doc"
-        ],
-        [
-          316,
-          false,
-          "decl_doc"
-        ],
-        [
-          318,
-          false,
-          "decl_doc"
-        ],
-        [
-          320,
-          false,
-          "decl_doc"
-        ],
-        [
-          323,
-          false,
-          "decl_doc"
-        ],
-        [
-          326,
-          false,
-          "decl_doc"
-        ],
-        [
-          330,
-          false,
-          "decl_doc"
-        ],
-        [
-          333,
-          false,
-          "decl_doc"
-        ],
-        [
-          336,
-          false,
-          "decl_doc"
-        ],
-        [
-          340,
-          false,
-          "decl_doc"
-        ],
-        [
-          344,
-          false,
-          "decl_doc"
-        ],
-        [
-          348,
-          false,
-          "decl_doc"
-        ],
-        [
-          352,
-          false,
-          "decl_doc"
-        ],
-        [
-          357,
-          false,
-          "decl_doc"
-        ],
-        [
-          361,
-          false,
-          "decl_doc"
-        ],
-        [
-          365,
-          false,
-          "decl_doc"
-        ],
-        [
-          369,
-          false,
-          "decl_doc"
-        ],
-        [
-          373,
-          false,
-          "decl_doc"
-        ],
-        [
-          377,
-          false,
-          "decl_doc"
-        ],
-        [
-          384,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/Shift.lean": {
-      "code_sha256": "04ad710e88dac005f6113a1939384e5bd48cba044c2523f7fe1807c8d0b93297",
-      "code_lines": 185,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ],
-        [
-          55,
-          false,
-          "decl_doc"
-        ],
-        [
-          83,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/TwoPoint.lean": {
-      "code_sha256": "f67c0544859a5c78db1db12a2942af2e6970756a4be42acad24ac95f92059713",
-      "code_lines": 99,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          59,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/Utility.lean": {
-      "code_sha256": "32bd3a0b1d5598a07654964abaea1545672f9a5d28c26aa84b540f44f53c458c",
-      "code_lines": 163,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          51,
-          false,
-          "mod_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ],
-        [
-          69,
-          false,
-          "decl_doc"
-        ],
-        [
-          88,
-          false,
-          "mod_doc"
-        ],
-        [
-          88,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/Variance.lean": {
-      "code_sha256": "62d81393fbe2da44e6fbf7cbd641bfc78d4a4d0846f4dc5d3facc623ba6daba8",
-      "code_lines": 220,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          69,
-          false,
-          "decl_doc"
-        ],
-        [
-          94,
-          false,
-          "decl_doc"
-        ],
-        [
-          121,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/Verification.lean": {
-      "code_sha256": "9899eb14f1abdaa4bc70d640d6f037694365b95ddda599bd61af59fdfbee6a38",
-      "code_lines": 381,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          30,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          56,
-          false,
-          "decl_doc"
-        ],
-        [
-          78,
-          false,
-          "mod_doc"
-        ],
-        [
-          85,
-          false,
-          "decl_doc"
-        ],
-        [
-          103,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AgeBasedAllocationDominatedRegularSaver/Verify.lean": {
-      "code_sha256": "c729816b102568a73d7d9ae5b5295bcdce0886dc2450fb06c08304646e2fda72",
-      "code_lines": 252,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "515d13e8582296701b72fdf3cff11c71e48790d7053780499680a07dae863e93",
-    "lakefile.toml": "e4487d34a7bb4782fbbf245cf5862cae113fb7bc1c98d061d7129fc6c06e71dd"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.balance_holds",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.feedbackWealth_holds",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftPolicy_holds_third",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftPolicy_fails",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.wealth_holds",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.returnSup_fails",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.two_date_classification_witness",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.wealth_fails",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.extendedMean_holds",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.glideShares_fails",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftAmount_fails",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.three_dates_needed_witness",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.admissibleReturns_holds",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftAmount_holds_negative",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.feasible_fails_foresight",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.maxBalance_characterization_witness",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.cutoffShare_holds",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.maxBalance_holds",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.glide_path_replacement_witness",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.extendedMean_fails",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.dominates_holds",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.feasible_fails_borrowing",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftAmount_holds",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.returnSup_holds_top",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.admissibleReturns_fails",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.feedbackWealth_fails",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.ageRule_fails",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.isDominated_fails",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftGap_fails",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.exists_active_shift_witness",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.maxBalance_fails",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.constant_share_replacement_witness",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.isDominated_holds",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.exchangeableReturns_fails",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.ageRule_holds",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.age_rule_classification_witness",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.feedbackPolicy_holds",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.exists_two_point_returns",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.balance_fails",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.exchangeableReturns_holds",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftPolicy_holds_first",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.two_date_shift_dominates_witness",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.extendedMean_holds_bot",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.cutoffShare_fails",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.returnSup_holds",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.glide_path_variance_example_witness",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.ageRule_characterization_witness",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.dominates_fails",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.feasible_fails_short_sale",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.glideShares_holds",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftPolicy_holds_second",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.shiftGap_holds",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.feedbackPolicy_fails",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.feasible_holds",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.cutoffShare_holds_top",
-      "AgeBasedAllocationDominatedRegularSaver.Sanity.exchangeable_returns_replacements_witness"
-    ],
-    "nonvacuous_witnesses": 11,
-    "positive_tests": 25,
-    "negative_tests": 20,
-    "errors": []
   }
 }

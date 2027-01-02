@@ -114,11 +114,14 @@ hypotheses. `A.` stands for `AdmissibleReturns.` and `E.` for `ExchangeableRetur
 | 4 | linear glide path | `shiftGap_glide`, `shiftAmount_glide`, `glide_active`, `A.glide_facts` |
 | 4 | constant share | `shiftGap_const`, `shiftAmount_const`, `const_active`, `A.constant_facts` |
 | 4 | equal means | `A.mean_shift` |
-| 4 | variance | `swap_identDistrib`, `A.integral_sq_sub`, `A.variance_shift`, `A.glide_facts`, `A.constant_facts` |
+| 4 | variance: from e of half the size of k to e = k/2 and W′ = (W + W^τ)/2, also where k = 0 | replaced: `A.variance_shift` assumes 2e = k almost surely and derives the formula for W′ inside its proof without the weight t; `A.glide_facts` and `A.constant_facts` check 2e = k, the latter for c ≤ 2/3 |
+| 4 | variance: the amount saved | `swap_identDistrib`, `A.integral_sq_sub`, `A.variance_shift`, `A.glide_facts`, `A.constant_facts` |
 | 4 | the example 17/256 | `two_point_mean`, `two_point_admissible`, `glide_path_variance_example` |
 | 5 | "only if" for n = 2 | `gap_of_inactive`, `A.two_dates` |
 | 5 | "if" for n = 2 | `A.line_undominated`, `cutoffShare_two`, `A.cutoff_undominated`, `A.two_dates` |
-| 5 | why n ≥ 3 is needed | `three_dates_needed` |
+| 5 | why n ≥ 3 is needed: for n = 2 and unit deposits the cutoff is 1/2 | `cutoffShare_two`, with both deposits equal to 1 |
+| 5 | why n ≥ 3 is needed: a rule with 2z_2 = z_1 is undominated | `A.two_dates`, with both deposits equal to 1 |
+| 5 | why n ≥ 3 is needed: (1/2, 1/4) is undominated and not on the list, and (1, 1/2) is undominated | `three_dates_needed`. That (1, 1/2) is on the list for n = 2 is not a separate theorem; it follows from the cutoff 1/2 |
 | 5 | the number b | `A.one_le_returnSup`, `A.balance_le`, `maxBalance_unit`, `maxBalance_characterization` |
 | 5 | named rules with any positive deposits | `A.glide_dominated`, `A.constant_dominated` |
 | 6 | exchange of two dates, and an active date with different returns | `swap_law`, `E.differ`, `E.shift_dominates` |
